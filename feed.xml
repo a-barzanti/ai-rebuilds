@@ -5,9 +5,54 @@
   <subtitle>Software and games rebuilt by AI agents and clean-room teams, as they are added to the list.</subtitle>
   <link rel="alternate" type="text/html" href="https://ai-rebuilds.com/" />
   <link rel="self" type="application/atom+xml" href="https://ai-rebuilds.com/feed.xml" />
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>AI Rebuilds</name><uri>https://ai-rebuilds.com/</uri></author>
   <icon>https://ai-rebuilds.com/assets/favicon.svg</icon>
+  <entry>
+    <id>https://ai-rebuilds.com/#kuna</id>
+    <title>Kuna: Agent-first decompiler</title>
+    <link rel="alternate" type="text/html" href="https://ai-rebuilds.com/#kuna" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Tools for rebuilders" />
+    <content type="html">&lt;p&gt;A Rust decompiler ported from Ghidra&amp;#39;s and built to be driven and improved by coding agents. Ships a skill for Claude Code, Codex and OpenCode, and can serve as Ghidra&amp;#39;s decompiler backend. Its commits are co-written with Claude.&lt;/p&gt;&lt;p&gt;AI-built, Tool, Noelo Lab&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://kuna.noelo.org&quot;&gt;Website&lt;/a&gt; · &lt;a href=&quot;https://github.com/Noelo-Lab/kuna&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ai-rebuilds.com/#paleblood</id>
+    <title>Paleblood: rebuilds Bloodborne (PS4, 2015)</title>
+    <link rel="alternate" type="text/html" href="https://ai-rebuilds.com/#paleblood" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Games rebuilt with AI" />
+    <content type="html">&lt;p&gt;Rebuilds Bloodborne (PS4, 2015). Rewrites the game&amp;#39;s code as readable C++, one verified function at a time, with its own runtime. Not playable yet: it reaches the title screen and early scenes. Many commits are co-written with Codex.&lt;/p&gt;&lt;p&gt;AI-assisted, Decompilation, 2026, Yharnam Hunters&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Yharnam-Hunters/Paleblood&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ai-rebuilds.com/#openrac</id>
+    <title>OpenRAC: rebuilds Ratchet &amp; Clank series (PS2, 2002 to 2005)</title>
+    <link rel="alternate" type="text/html" href="https://ai-rebuilds.com/#openrac" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Games rebuilt with AI" />
+    <content type="html">&lt;p&gt;Rebuilds Ratchet &amp;amp; Clank series (PS2, 2002 to 2005). A matching decompilation and PC port of the series. Ratchet &amp;amp; Clank and Going Commando are playable from your own disc; the later games are in progress. Some commits are co-written with Claude and Codex.&lt;/p&gt;&lt;p&gt;AI-assisted, Decompilation, 2026, OpenRAC&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://openrac.dev/&quot;&gt;Website&lt;/a&gt; · &lt;a href=&quot;https://github.com/OpenRAC/OpenRAC&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ai-rebuilds.com/#gt4-regpu</id>
+    <title>Gran Turismo 4 ReGPU: rebuilds Gran Turismo 4 (PS2, 2004)</title>
+    <link rel="alternate" type="text/html" href="https://ai-rebuilds.com/#gt4-regpu" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Games rebuilt with AI" />
+    <content type="html">&lt;p&gt;Rebuilds Gran Turismo 4 (PS2, 2004). A native Windows port built on the gt4-decomp matching decompilation, developed with Claude Code. Playable but in progress; bring your own copy.&lt;/p&gt;&lt;p&gt;AI-built, Port, 2026, zer0ducksgiven&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ai-rebuilds.com/#halo2-decomp</id>
+    <title>Halo 2 decompilation: rebuilds Halo 2 (Xbox, 2004)</title>
+    <link rel="alternate" type="text/html" href="https://ai-rebuilds.com/#halo2-decomp" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Games rebuilt with AI" />
+    <content type="html">&lt;p&gt;Rebuilds Halo 2 (Xbox, 2004). A community matching decompilation, rebuilt byte for byte, aimed at native PC, Linux and handheld ports. Contributors, the maintainer included, work in parallel lanes with Claude and Codex; about 89% of the game&amp;#39;s code matches so far.&lt;/p&gt;&lt;p&gt;AI-built, Decompilation, 2026, kirklandsig&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/kirklandsig/halo2-decompiled&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://ai-rebuilds.com/#harddaysengine</id>
     <title>HardDaysEngine: rebuilds Moonstone: A Hard Days Knight (Amiga, 1991)</title>
