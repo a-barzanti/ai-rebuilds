@@ -600,7 +600,7 @@
     <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="Games rebuilt with AI" />
-    <content type="html">&lt;p&gt;Rebuilds Klonoa: Empire of Dreams (GBA, 2001). A matching decompilation in progress since March 2026, with Claude Code credited in its commits.&lt;/p&gt;&lt;p&gt;AI-assisted, Decompilation, 2026, Dream Atelier&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Dream-Atelier/kl-eod-decomp&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Rebuilds Klonoa: Empire of Dreams (GBA, 2001). A matching decompilation in progress since March 2026, with Claude Code credited in its commits.&lt;/p&gt;&lt;p&gt;AI-assisted, Decompilation, 2026, Dream Atelier&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/macabeus/kl-eod-decomp&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://ai-rebuilds.com/#melee-decomp</id>
