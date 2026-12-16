@@ -23,7 +23,7 @@ If this list is useful to you, **star the repo**. It helps other people find it.
 ## The list
 
 <!-- list:start -->
-_92 projects. List updated 8 Dec 2026; GitHub stars refreshed 15 Dec 2026. Browse, search and filter it at [ai-rebuilds.com](https://ai-rebuilds.com)._
+_98 projects. List updated 16 Dec 2026; GitHub stars refreshed 16 Dec 2026. Browse, search and filter it at [ai-rebuilds.com](https://ai-rebuilds.com)._
 
 - [ArtCraft Crafting Apps](#artcraft-crafting-apps)
 - [Software rebuilt with AI](#software-rebuilt-with-ai)
@@ -37,27 +37,27 @@ _92 projects. List updated 8 Dec 2026; GitHub stars refreshed 15 Dec 2026. Brows
 
 A suite of desktop apps, each rebuilding a well-known creative or office tool from scratch in Rust. The authors describe them as clean-room reimplementations written predominantly by Claude Code and other AI agents.
 
-- **[PhotoCraft](https://github.com/storytold/photocraft)**: rebuilds Adobe Photoshop. A layer-based photo editor written from scratch in Rust. _AI-built, Clean-room, ★ 84.5k_
-- **[ArtCraft](https://getartcraft.com)**: rebuilds Adobe Creative Cloud and Microsoft Office. The umbrella project and launcher for the Crafting Apps below. ([write-up](https://www.phoronix.com/news/Photocraft-Filmcraft-AI)) _AI-built, Clean-room, ★ 43.7k_
-- **[PdfCraft](https://github.com/storytold/pdfcraft)**: rebuilds Adobe Acrobat. A PDF reader and editor written from scratch in Rust. _AI-built, Clean-room, ★ 23.3k_
-- **[FilmCraft](https://github.com/storytold/filmcraft)**: rebuilds Adobe Premiere Pro. A nonlinear video editor written from scratch in Rust. _AI-built, Clean-room, ★ 19.9k_
-- **[WordCraft](https://github.com/storytold/wordcraft)**: rebuilds Microsoft Word. A word processor, described as a clean-room reimplementation in pure Rust. _AI-built, Clean-room, ★ 19.3k_
+- **[PhotoCraft](https://github.com/storytold/photocraft)**: rebuilds Adobe Photoshop. A layer-based photo editor written from scratch in Rust. _AI-built, Clean-room, ★ 84.8k_
+- **[ArtCraft](https://getartcraft.com)**: rebuilds Adobe Creative Cloud and Microsoft Office. The umbrella project and launcher for the Crafting Apps below. ([write-up](https://www.phoronix.com/news/Photocraft-Filmcraft-AI)) _AI-built, Clean-room, ★ 43.8k_
+- **[PdfCraft](https://github.com/storytold/pdfcraft)**: rebuilds Adobe Acrobat. A PDF reader and editor written from scratch in Rust. _AI-built, Clean-room, ★ 23.6k_
+- **[FilmCraft](https://github.com/storytold/filmcraft)**: rebuilds Adobe Premiere Pro. A nonlinear video editor written from scratch in Rust. _AI-built, Clean-room, ★ 20k_
+- **[WordCraft](https://github.com/storytold/wordcraft)**: rebuilds Microsoft Word. A word processor, described as a clean-room reimplementation in pure Rust. _AI-built, Clean-room, ★ 19.4k_
 - **[LightCraft](https://github.com/storytold/lightcraft)**: rebuilds Adobe Lightroom. A non-destructive photo developer and organizer written from scratch in Rust. _AI-built, Clean-room, ★ 17k_
 - **[VectorCraft](https://github.com/storytold/vectorcraft)**: rebuilds Adobe Illustrator. A vector art tool written from scratch in Rust. _AI-built, Clean-room, ★ 12.6k_
 - **[EffectCraft](https://github.com/storytold/effectcraft)**: rebuilds Adobe After Effects. Motion graphics and compositing, written from scratch in Rust. _AI-built, Clean-room, ★ 9.9k_
-- **[CADCraft](https://github.com/storytold/cadcraft)**: rebuilds AutoCAD. Computer-aided design and drafting, described as a clean-room AutoCAD-style app in Rust. _AI-built, Clean-room, ★ 9k_
+- **[CADCraft](https://github.com/storytold/cadcraft)**: rebuilds AutoCAD. Computer-aided design and drafting, described as a clean-room AutoCAD-style app in Rust. _AI-built, Clean-room, ★ 9.1k_
 - **[GridCraft](https://github.com/storytold/gridcraft)**: rebuilds Microsoft Excel. A spreadsheet, described as a clean-room reimplementation in pure Rust. _AI-built, Clean-room, ★ 8.2k_
-- **[FigCraft](https://github.com/storytold/figcraft)**: rebuilds Figma. Interface design and prototyping, a clean-room take on collaborative design tools in Rust. _AI-built, Clean-room, ★ 6k_
+- **[FigCraft](https://github.com/storytold/figcraft)**: rebuilds Figma. Interface design and prototyping, a clean-room take on collaborative design tools in Rust. _AI-built, Clean-room, ★ 6.1k_
 - **[DesignCraft](https://github.com/storytold/designcraft)**: rebuilds Adobe InDesign. A page layout and publishing editor written from scratch in Rust. _AI-built, Clean-room, ★ 5.6k_
 - **[DeckCraft](https://github.com/storytold/deckcraft)**: rebuilds Microsoft PowerPoint. Presentations and slide shows, described as a clean-room reimplementation in pure Rust. _AI-built, Clean-room, ★ 5.2k_
 - **[SoundCraft](https://github.com/storytold/soundcraft)**: rebuilds Avid Pro Tools. A digital audio workstation, described as a clean-room reimplementation in pure Rust. _AI-built, Clean-room, ★ 4.8k_
-- **[AniCraft](https://github.com/storytold/anicraft)**: rebuilds Adobe Animate. A 2D animation editor written from scratch in Rust. The newest app in the suite. _AI-built, Clean-room, ★ 669_
+- **[AniCraft](https://github.com/storytold/anicraft)**: rebuilds Adobe Animate. A 2D animation editor written from scratch in Rust. The newest app in the suite. _AI-built, Clean-room, ★ 680_
 
 ### Software rebuilt with AI
 
 Frameworks, compilers, parsers and engines that were rebuilt, ported or rewritten mostly by coding agents, with the people directing them.
 
-- **[Ladybird LibJS in Rust](https://github.com/LadybirdBrowser/ladybird)**: rebuilds Ladybird's C++ JavaScript engine frontend. Andreas Kling ported LibJS's lexer, parser, AST and bytecode generator from C++ to Rust in about two weeks, using Claude Code and Codex. ([write-up](https://ladybird.org/posts/adopting-rust/)) _AI-assisted, Port, ★ 71.7k_
+- **[Ladybird LibJS in Rust](https://github.com/LadybirdBrowser/ladybird)**: rebuilds Ladybird's C++ JavaScript engine frontend. Andreas Kling ported LibJS's lexer, parser, AST and bytecode generator from C++ to Rust in about two weeks, using Claude Code and Codex. ([write-up](https://ladybird.org/posts/adopting-rust/)) _AI-assisted, Port, ★ 72k_
 - **[vinext](https://github.com/cloudflare/vinext)**: rebuilds Next.js. Cloudflare reimplemented the Next.js API surface on Vite in about a week, with one engineer directing AI models. ([write-up](https://blog.cloudflare.com/vinext/)) _AI-built, Reimplementation, ★ 9.5k_
 - **[pgrust](https://pgrust.com)**: rebuilds PostgreSQL. A Rust reimplementation of Postgres that speaks its wire protocol and SQL dialect, with a new JIT-compiled query engine. Its author built it by directing coding agents, mainly Codex. Still in beta. ([write-up](https://malisper.me/pgrust-rebuilding-postgres-in-rust-with-ai/)) _AI-built, Reimplementation, ★ 6.7k_
 - **[Claude's C Compiler](https://github.com/anthropics/claudes-c-compiler)**: rebuilds GCC, as a C compiler. Sixteen parallel Claude agents wrote a dependency-free C compiler in Rust that can build the Linux kernel. Not validated for production use. ([write-up](https://www.anthropic.com/engineering/building-c-compiler)) _AI-built, Reimplementation, ★ 2.9k_
@@ -65,7 +65,7 @@ Frameworks, compilers, parsers and engines that were rebuilt, ported or rewritte
 - **[FastRender](https://github.com/wilsonzlin/fastrender)**: rebuilds A web browser engine. An experimental browser engine written by thousands of parallel agents in Cursor's research on long-running autonomous coding. ([write-up](https://simonwillison.net/2026/Jan/23/fastrender/)) _AI-built, Reimplementation, ★ 1.6k_
 - **[JustHTML](https://github.com/EmilStenstrom/justhtml)**: rebuilds html5lib. A pure-Python HTML5 parser built with coding agents against the official html5lib test suite, which it passes in full. ([write-up](https://emilstenstrom.github.io/justhtml/correctness.html)) _AI-built, Reimplementation, ★ 1.2k_
 - **[ElixirOffice](https://github.com/leag1234/elixiroffice)**: rebuilds Microsoft Office's interface. An office suite with Microsoft Office's ribbon, dialogs and shortcuts, built on the ONLYOFFICE engine by way of Euro-Office. Gaël Duval directed LLM coding agents to build it. Desktop and self-hosted server versions, in beta. _AI-built, Reimplementation, ★ 1k_
-- **[solidcore](https://tangency-labs.github.io/solidcore/)**: rebuilds NVIDIA SMLib, a CAD solid-modelling kernel. A safe-Rust port of the open-source SMLib B-rep kernel that now runs SolidCraft. Many coding agents work on it in parallel under a shared AGENTS.md rulebook, and it has since moved away from the original design. Experimental. _AI-built, Port, ★ 586_
+- **[solidcore](https://tangency-labs.github.io/solidcore/)**: rebuilds NVIDIA SMLib, a CAD solid-modelling kernel. A safe-Rust port of the open-source SMLib B-rep kernel that now runs SolidCraft. Many coding agents work on it in parallel under a shared AGENTS.md rulebook, and it has since moved away from the original design. Experimental. _AI-built, Port, ★ 588_
 - **[justjshtml](https://github.com/simonw/justjshtml)**: rebuilds JustHTML, in JavaScript. Simon Willison had a coding agent port JustHTML to JavaScript, using the same test suite as the referee. _AI-built, Port, ★ 174_
 
 ### Games rebuilt with AI
@@ -73,17 +73,21 @@ Frameworks, compilers, parsers and engines that were rebuilt, ported or rewritte
 Decompilations, recompilations and reconstructions of games where AI agents did much of the work. Every one needs your own copy of the game.
 
 - **[Super Smash Bros. Melee decompilation](https://github.com/doldecomp/melee)**: rebuilds Super Smash Bros. Melee (GameCube, 2001). A human-led project since 2020 that finished matching all functions in 2026. AI tools proposed candidates, and some commits credit AI co-authors. _AI-assisted, Decompilation, ★ 2.5k_
-- **[OpenRAC](https://openrac.dev/)**: rebuilds Ratchet & Clank series (PS2, 2002 to 2005). A matching decompilation and PC port of the series. Ratchet & Clank and Going Commando are playable from your own disc; the later games are in progress. Some commits are co-written with Claude and Codex. _AI-assisted, Decompilation, ★ 298_
+- **[CPS-2 Recomp](https://github.com/tmcleroy/cps2recomp)**: rebuilds Capcom CPS-2 arcade games (1993 to 2003). Translates each game's program ahead of time into C++ and runs it on a purpose-built machine, not an emulator, on macOS, Linux, Windows and Android. The fighting games gain training mode, rollback netplay and widescreen. Most commits are co-written with Claude or Codex. _AI-built, Recompilation, ★ 359_
+- **[OpenRAC](https://openrac.dev/)**: rebuilds Ratchet & Clank series (PS2, 2002 to 2005). A matching decompilation and PC port of the series. Ratchet & Clank and Going Commando are playable from your own disc; the later games are in progress. Some commits are co-written with Claude and Codex. _AI-assisted, Decompilation, ★ 299_
 - **[Super Mario 64 DS decompilation](https://github.com/tangosdev/sm64ds-decomp)**: rebuilds Super Mario 64 DS (Nintendo DS, 2004). A from-scratch, byte-matching decompilation into C and C++, nearly complete, made with Claude, Codex and other models. _AI-built, Decompilation, ★ 294_
-- **[Paleblood](https://github.com/Yharnam-Hunters/Paleblood)**: rebuilds Bloodborne (PS4, 2015). Rewrites the game's code as readable C++, one verified function at a time, with its own runtime. Not playable yet: it reaches the title screen and early scenes. Many commits are co-written with Codex. _AI-assisted, Decompilation, ★ 244_
-- **[Snowboard Kids 2 decompilation](https://github.com/cdlewis/snowboardkids2-decomp)**: rebuilds Snowboard Kids 2 (N64, 1999). Chris Lewis ran Claude in an unattended loop, one function at a time, and reached a 100% matching decompilation. His blog posts made the method famous. ([write-up](https://blog.chrislewis.au/using-coding-agents-to-decompile-nintendo-64-games/)) _AI-built, Decompilation, ★ 200_
-- **[Halo 2 decompilation](https://github.com/kirklandsig/halo2-decompiled)**: rebuilds Halo 2 (Xbox, 2004). A community matching decompilation, rebuilt byte for byte, aimed at native PC, Linux and handheld ports. Contributors, the maintainer included, work in parallel lanes with Claude and Codex; about 89% of the game's code matches so far. _AI-built, Decompilation, ★ 186_
+- **[Resident Evil Code: Veronica X recomp](https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC)**: rebuilds Resident Evil Code: Veronica X HD (PS3, 2011). A native Windows port of the PS3 release made by static recompilation, with speedrun tools, saves anywhere and custom skins. Bring your own PSN copy. Most commits are co-written with an AI agent. _AI-built, Recompilation, ★ 255_
+- **[Paleblood](https://github.com/Yharnam-Hunters/Paleblood)**: rebuilds Bloodborne (PS4, 2015). Rewrites the game's code as readable C++, one verified function at a time, with its own runtime. Not playable yet: it reaches the title screen and early scenes. Many commits are co-written with Codex. _AI-assisted, Decompilation, ★ 246_
+- **[Snowboard Kids 2 decompilation](https://github.com/cdlewis/snowboardkids2-decomp)**: rebuilds Snowboard Kids 2 (N64, 1999). Chris Lewis ran Claude in an unattended loop, one function at a time, and reached a 100% matching decompilation. His blog posts made the method famous. ([write-up](https://blog.chrislewis.au/using-coding-agents-to-decompile-nintendo-64-games/)) _AI-built, Decompilation, ★ 201_
+- **[Halo 2 decompilation](https://github.com/kirklandsig/halo2-decompiled)**: rebuilds Halo 2 (Xbox, 2004). A community matching decompilation, rebuilt byte for byte, aimed at native PC, Linux and handheld ports. Contributors, the maintainer included, work in parallel lanes with Claude and Codex; about 89% of the game's code matches so far. _AI-built, Decompilation, ★ 187_
 - **[DX-Ball reconstruction](https://github.com/N0zoM1z0/dx-ball)**: rebuilds DX-Ball 1.07 (Windows, 1996). A coding agent driving REA reconstructs the game, checked against the original x86 with differential tests and a pinned MSVC toolchain. _AI-built, Reimplementation, ★ 124_
+- **[NYC REEDux](https://github.com/roz1077/true-crime-new-york-city-recomp)**: rebuilds True Crime: New York City (Xbox, 2005). A native Windows and Linux port of the Xbox game, statically recompiled to C++ with Xbox XBE Recomp, adding widescreen, modern upscalers and save fixes. Many commits are co-written with an AI agent. _AI-assisted, Recompilation, ★ 105_
 - **[Brave Fencer Musashi decompilation](https://github.com/Druthulu/BFM-decomp)**: rebuilds Brave Fencer Musashi (PlayStation, 1998). A matching decompilation whose rebuilt binaries are byte-identical to the originals. The repo documents how AI was used. ([write-up](https://github.com/Druthulu/BFM-decomp/blob/main/docs/story.md)) _AI-assisted, Decompilation, ★ 103_
-- **[Gran Turismo 4 ReGPU](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU)**: rebuilds Gran Turismo 4 (PS2, 2004). A native Windows port built on the gt4-decomp matching decompilation, developed with Claude Code. Playable but in progress; bring your own copy. _AI-built, Port, ★ 71_
+- **[Gran Turismo 4 ReGPU](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU)**: rebuilds Gran Turismo 4 (PS2, 2004). A native Windows port built on the gt4-decomp matching decompilation, developed with Claude Code. Playable but in progress; bring your own copy. _AI-built, Port, ★ 74_
 - **[Snowboard Kids decompilation](https://github.com/cdlewis/snowboardkids-decomp)**: rebuilds Snowboard Kids (N64, 1998). The same approach applied to the first game, again reaching 100% matching code, with several AI models. _AI-built, Decompilation, ★ 60_
-- **[Little Planet](https://github.com/carl0srmz/littleplanet)**: rebuilds Sonic CD (Mega-CD, 1993). A static recompilation of Sonic CD into a native PC program. _AI-assisted, Recompilation, ★ 57_
-- **[DRIG](https://github.com/PipeKnight/drig-race-driver)**: rebuilds Race Driver: GRID (PC, 2008). A Rust and Bevy engine that plays the 2008 racing game from your own Steam or GOG copy. The author studies the original in Ghidra and checks the new code against recorded driving and audio traces. Single races can be finished; v0.1.0 is experimental. _AI-built, Reimplementation, ★ 54_
+- **[DRIG](https://github.com/PipeKnight/drig-race-driver)**: rebuilds Race Driver: GRID (PC, 2008). A Rust and Bevy engine that plays the 2008 racing game from your own Steam or GOG copy. The author studies the original in Ghidra and checks the new code against recorded driving and audio traces. Single races can be finished; v0.1.0 is experimental. _AI-built, Reimplementation, ★ 56_
+- **[Little Planet](https://github.com/carl0srmz/littleplanet)**: rebuilds Sonic CD (Mega-CD, 1993). A static recompilation of Sonic CD into a native PC program. _AI-assisted, Recompilation, ★ 56_
+- **[Breath of Fire III PC Port](https://github.com/kerokline/BreathOfFire3PCPort)**: rebuilds Breath of Fire III (PC, 2001). Replaces the buggy 2001 Chinese PC port's executable with a decompiled one that carries no Capcom code, and installs from the PC, PlayStation or PSP release. The author, a database developer, says the project relies heavily on AI for its code. _AI-built, Decompilation, ★ 44_
 - **[Klonoa: Empire of Dreams decompilation](https://github.com/macabeus/kl-eod-decomp)**: rebuilds Klonoa: Empire of Dreams (GBA, 2001). A matching decompilation in progress since March 2026, with Claude Code credited in its commits. _AI-assisted, Decompilation, ★ 17_
 - **[HardDaysEngine](https://github.com/krj29b/HardDaysEngine)**: rebuilds Moonstone: A Hard Days Knight (Amiga, 1991). A Python engine that decodes the game's scripts, graphics and sound from your own Amiga disk images at runtime, and runs a deterministic 50 Hz simulation with exact 68000 arithmetic. The author describes it as a clean-room reimplementation. _AI-built, Clean-room, ★ 3_
 
@@ -109,8 +113,8 @@ Long-running community engines that play classic games on modern systems. Most l
 - **[Freedoom](https://freedoom.github.io)**: rebuilds Doom's game data. Complete free replacement art, sound and levels for any Doom engine. It shows how a project can avoid the original assets altogether. _Reimplementation, ★ 1.4k_
 - **[GemRB](https://gemrb.org)**: rebuilds BioWare's Infinity Engine (Baldur's Gate, Planescape: Torment). A portable implementation of the Infinity Engine. _Reimplementation, ★ 1.3k_
 - **[Falltergeist](https://github.com/falltergeist/falltergeist)**: rebuilds Fallout 2. A cross-platform Fallout 2 engine in C++. Development has been quiet since 2023. _Reimplementation, ★ 883_
-- **[Exult](https://exult.info)**: rebuilds Ultima VII. Recreates Ultima VII and its expansion for modern systems from the original data files. _Reimplementation, ★ 717_
-- **[Open Fodder](https://github.com/OpenFodder/openfodder)**: rebuilds Cannon Fodder. An open-source engine for Cannon Fodder that also runs the free demo data. _Reimplementation, ★ 630_
+- **[Exult](https://exult.info)**: rebuilds Ultima VII. Recreates Ultima VII and its expansion for modern systems from the original data files. _Reimplementation, ★ 718_
+- **[Open Fodder](https://github.com/OpenFodder/openfodder)**: rebuilds Cannon Fodder. An open-source engine for Cannon Fodder that also runs the free demo data. _Reimplementation, ★ 633_
 
 ### Decompilations and recompilations
 
@@ -122,6 +126,8 @@ Human-led projects that turned console games back into buildable source code or 
 - **[Ocarina of Time decompilation](https://github.com/zeldaret/oot)**: rebuilds The Legend of Zelda: Ocarina of Time (N64, 1998). A matching decompilation by the zeldaret team. _Decompilation, ★ 5.8k_
 - **[2 Ship 2 Harkinian](https://github.com/2ship2harkinian/2ship2harkinian)**: rebuilds The Legend of Zelda: Majora's Mask (N64, 2000). A PC port of Majora's Mask built on its decompilation. _Port, ★ 2.6k_
 - **[Perfect Dark PC port](https://github.com/perfect-dark-pc-port/perfect_dark)**: rebuilds Perfect Dark (N64, 2000). A port of the Perfect Dark decompilation to modern platforms. _Port, ★ 2.1k_
+- **[Lain decompilation](https://github.com/virtualonno/lain)**: rebuilds Serial Experiments Lain (PS1, 1998). A 100% matching decompilation in C and MIPS assembly; both discs' executable is rebuilt byte for byte from one source tree. _Decompilation, ★ 204_
+- **[SSX 3, decompiled](https://github.com/andersfischernielsen/ssx3-decomp)**: rebuilds SSX 3 (PS2, 2003). Statically recompiles the game to Rust, then replaces it function by function with hand-ported Rust; rendering, sound and input are native. Fully playable. Ships an AGENTS.md for coding agents. _AI-assisted, Recompilation, ★ 70_
 
 ### Clean-room classics
 
@@ -145,19 +151,19 @@ Famous independent reimplementations, from the BIOS that made PC clones possible
 
 What people use to study the original and check the rebuild against it: decompilers, AI bridges, matching and diffing tools.
 
-- **[REA](https://github.com/morluto/rea)**: rebuilds Reverse engineering for AI agents. Gives a coding agent tools to study apps and binaries, including APKs, native code, .NET, Electron and web pages. Every finding cites its evidence. The DX-Ball reconstruction above uses it. _Tool, ★ 500k_
+- **[REA](https://github.com/morluto/rea)**: rebuilds Reverse engineering for AI agents. Gives a coding agent tools to study apps and binaries, including APKs, native code, .NET, Electron and web pages. Every finding cites its evidence. The DX-Ball reconstruction above uses it. _Tool, ★ 501k_
 - **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)**: rebuilds Disassembler and decompiler. The NSA's free reverse-engineering suite, with disassembly, pseudocode and scripting. _Tool, ★ 103k_
-- **[jadx](https://github.com/skylot/jadx)**: rebuilds Android app decompiler. Decompiles DEX and APK files to readable Java. _Tool, ★ 52.3k_
+- **[jadx](https://github.com/skylot/jadx)**: rebuilds Android app decompiler. Decompiles DEX and APK files to readable Java. _Tool, ★ 52.4k_
 - **[IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)**: rebuilds IDA Pro, for AI agents. Connects IDA Pro to language models over MCP. _Tool, ★ 13.8k_
 - **[GhidraMCP](https://github.com/LaurieWired/GhidraMCP)**: rebuilds Ghidra, for AI agents. An MCP server that lets an AI model drive Ghidra. _Tool, ★ 12.3k_
 - **[N64Recomp](https://github.com/N64Recomp/N64Recomp)**: rebuilds N64 static recompiler. Turns N64 game code into C that compiles to a native program. Zelda64Recomp is built with it. _Tool, ★ 8.5k_
 - **[Kuna](https://kuna.noelo.org)**: rebuilds Agent-first decompiler. A Rust decompiler ported from Ghidra's and built to be driven and improved by coding agents. Ships a skill for Claude Code, Codex and OpenCode, and can serve as Ghidra's decompiler backend. Its commits are co-written with Claude. _AI-built, Tool, ★ 1.2k_
-- **[GhidrAssist](https://github.com/symgraph/GhidrAssist)**: rebuilds LLM help inside Ghidra. A Ghidra extension that explains functions and suggests names with an LLM. _Tool, ★ 788_
-- **[m2c](https://github.com/matt-kempster/m2c)**: rebuilds Assembly to C. A decompiler that turns MIPS, PowerPC, ARM and SuperH assembly into a first draft of C. _Tool, ★ 687_
+- **[GhidrAssist](https://github.com/symgraph/GhidrAssist)**: rebuilds LLM help inside Ghidra. A Ghidra extension that explains functions and suggests names with an LLM. _Tool, ★ 789_
+- **[m2c](https://github.com/matt-kempster/m2c)**: rebuilds Assembly to C. A decompiler that turns MIPS, PowerPC, ARM and SuperH assembly into a first draft of C. _Tool, ★ 686_
 - **[decomp.me](https://decomp.me)**: rebuilds Shared matching decompilation. Paste a function and work with others in the browser until the compiled output matches the original. _Tool, ★ 670_
 - **[objdiff](https://github.com/encounter/objdiff)**: rebuilds Object file diffing. A local tool that diffs your compiled code against the original, used by most decompilation projects. _Tool, ★ 630_
-- **[decomp.wtf](https://github.com/i12bp8/decomp.wtf)**: rebuilds Agent-driven matching decompilation. A command-line tool that lets Claude Code and similar agents decompile GameCube and Wii games you own, function by function. Its author archived it in October 2026. _Tool, ★ 558_
-- **[splat](https://github.com/ethteck/splat)**: rebuilds Binary splitter. Splits a ROM into code and asset files to start a decompilation. _Tool, ★ 391_
+- **[decomp.wtf](https://github.com/i12bp8/decomp.wtf)**: rebuilds Agent-driven matching decompilation. A command-line tool that lets Claude Code and similar agents decompile GameCube and Wii games you own, function by function. Its author archived it in October 2026. _Tool, ★ 559_
+- **[splat](https://github.com/ethteck/splat)**: rebuilds Binary splitter. Splits a ROM into code and asset files to start a decompilation. _Tool, ★ 392_
 - **[decomp-permuter](https://github.com/simonlindholm/decomp-permuter)**: rebuilds Match finder. Randomly rewrites C code to find a version that compiles to the original bytes. _Tool, ★ 250_
 
 ### Sources and credits
@@ -188,6 +194,7 @@ Other lists that track rebuilds, reimplementations and decompilations. Worth bro
 - [Awesome REA Cases](https://github.com/songshikang0111/awesome-REA-cases) by songshikang0111. AI-assisted reverse-engineering case studies, separating reported from reproduced results.
 - [awesome-rea](https://github.com/yibie/awesome-rea) by yibie. AI-assisted game decompilations and ports organized around their stated acceptance checks, plus practitioner write-ups.
 - [Awesome REA (AIshihzong)](https://github.com/AIshihzong/awesome-reverse-engineer-anything) by AIshihzong. Bilingual (EN/中文) list of AI reverse-engineering and rebuild cases, each checked against its sources for whether it really used REA, with an index by the app a project replaces.
+- [Awesome Reverse Engineer Anything (maluramichael)](https://github.com/maluramichael/awesome-reverse-engineer-anything) by maluramichael. Trending open reverse-engineering projects across apps, games, consoles, protocols and devices, with daily star trends.
 <!-- list:end -->
 
 ## Contributing

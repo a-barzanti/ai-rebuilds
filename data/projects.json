@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "refreshed": "2026-12-15",
+  "updated": "2026-12-16",
+  "refreshed": "2026-12-16",
   "categories": [
     {
       "id": "craft",
@@ -54,8 +54,8 @@
       "writeup": "https://www.phoronix.com/news/Photocraft-Filmcraft-AI",
       "added": "2026-10-29",
       "github": {
-        "stars": 43703,
-        "pushed": "2026-12-14",
+        "stars": 43818,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -73,8 +73,8 @@
       "repo": "https://github.com/storytold/photocraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 84535,
-        "pushed": "2026-12-15",
+        "stars": 84756,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -92,8 +92,8 @@
       "repo": "https://github.com/storytold/filmcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 19922,
-        "pushed": "2026-12-15",
+        "stars": 19988,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -111,8 +111,8 @@
       "repo": "https://github.com/storytold/lightcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 17002,
-        "pushed": "2026-12-15",
+        "stars": 17032,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -130,8 +130,8 @@
       "repo": "https://github.com/storytold/vectorcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 12553,
-        "pushed": "2026-12-15",
+        "stars": 12587,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -149,8 +149,8 @@
       "repo": "https://github.com/storytold/effectcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 9861,
-        "pushed": "2026-12-15",
+        "stars": 9898,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -168,8 +168,8 @@
       "repo": "https://github.com/storytold/designcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 5576,
-        "pushed": "2026-12-15",
+        "stars": 5587,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -187,8 +187,8 @@
       "repo": "https://github.com/storytold/pdfcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 23282,
-        "pushed": "2026-12-15",
+        "stars": 23604,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -206,8 +206,8 @@
       "repo": "https://github.com/storytold/anicraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 669,
-        "pushed": "2026-12-15",
+        "stars": 680,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -225,8 +225,8 @@
       "repo": "https://github.com/storytold/figcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 6024,
-        "pushed": "2026-12-15",
+        "stars": 6064,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -244,8 +244,8 @@
       "repo": "https://github.com/storytold/wordcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 19323,
-        "pushed": "2026-12-15",
+        "stars": 19376,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -263,8 +263,8 @@
       "repo": "https://github.com/storytold/gridcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 8191,
-        "pushed": "2026-12-15",
+        "stars": 8212,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -282,8 +282,8 @@
       "repo": "https://github.com/storytold/deckcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 5180,
-        "pushed": "2026-12-15",
+        "stars": 5191,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -301,8 +301,8 @@
       "repo": "https://github.com/storytold/cadcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 9019,
-        "pushed": "2026-12-15",
+        "stars": 9064,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -320,8 +320,8 @@
       "repo": "https://github.com/storytold/soundcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 4799,
-        "pushed": "2026-12-15",
+        "stars": 4809,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -340,8 +340,8 @@
       "writeup": "https://blog.cloudflare.com/vinext/",
       "added": "2026-10-29",
       "github": {
-        "stars": 9469,
-        "pushed": "2026-12-14",
+        "stars": 9470,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "MIT"
       }
@@ -360,7 +360,7 @@
       "writeup": "https://www.anthropic.com/engineering/building-c-compiler",
       "added": "2026-10-29",
       "github": {
-        "stars": 2854,
+        "stars": 2856,
         "pushed": "2026-02-05",
         "archived": false,
         "licence": "CC0-1.0"
@@ -400,8 +400,8 @@
       "writeup": "https://ladybird.org/posts/adopting-rust/",
       "added": "2026-10-29",
       "github": {
-        "stars": 71734,
-        "pushed": "2026-12-15",
+        "stars": 71951,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "BSD-2-Clause"
       }
@@ -420,7 +420,7 @@
       "writeup": "https://emilstenstrom.github.io/justhtml/correctness.html",
       "added": "2026-10-29",
       "github": {
-        "stars": 1166,
+        "stars": 1165,
         "pushed": "2026-12-13",
         "archived": false,
         "licence": null
@@ -480,7 +480,7 @@
       "writeup": "https://malisper.me/pgrust-rebuilding-postgres-in-rust-with-ai/",
       "added": "2026-11-16",
       "github": {
-        "stars": 6658,
+        "stars": 6715,
         "pushed": "2026-11-18",
         "archived": false,
         "licence": "AGPL-3.0"
@@ -500,8 +500,8 @@
       "repo": "https://github.com/tangency-labs/solidcore",
       "added": "2026-11-19",
       "github": {
-        "stars": 586,
-        "pushed": "2026-12-15",
+        "stars": 588,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -519,8 +519,8 @@
       "repo": "https://github.com/leag1234/elixiroffice",
       "added": "2026-12-02",
       "github": {
-        "stars": 1004,
-        "pushed": "2026-12-14",
+        "stars": 1008,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "AGPL-3.0"
       }
@@ -539,7 +539,7 @@
       "writeup": "https://blog.chrislewis.au/using-coding-agents-to-decompile-nintendo-64-games/",
       "added": "2026-10-29",
       "github": {
-        "stars": 200,
+        "stars": 201,
         "pushed": "2026-10-23",
         "archived": false,
         "licence": null
@@ -596,7 +596,7 @@
       "repo": "https://github.com/doldecomp/melee",
       "added": "2026-10-29",
       "github": {
-        "stars": 2488,
+        "stars": 2490,
         "pushed": "2026-12-03",
         "archived": false,
         "licence": null
@@ -673,7 +673,7 @@
       "repo": "https://github.com/carl0srmz/littleplanet",
       "added": "2026-10-29",
       "github": {
-        "stars": 57,
+        "stars": 56,
         "pushed": "2026-11-19",
         "archived": false,
         "licence": null
@@ -692,8 +692,8 @@
       "repo": "https://github.com/PipeKnight/drig-race-driver",
       "added": "2026-12-02",
       "github": {
-        "stars": 54,
-        "pushed": "2026-12-15",
+        "stars": 56,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -712,7 +712,7 @@
       "added": "2026-12-02",
       "github": {
         "stars": 3,
-        "pushed": "2026-12-03",
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "MIT"
       }
@@ -729,8 +729,8 @@
       "url": "https://openrct2.io",
       "added": "2026-10-29",
       "github": {
-        "stars": 16685,
-        "pushed": "2026-12-14",
+        "stars": 16690,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -747,8 +747,8 @@
       "url": "https://www.openttd.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 8590,
-        "pushed": "2026-12-14",
+        "stars": 8598,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": null
       }
@@ -765,8 +765,8 @@
       "url": "https://openmw.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 6837,
-        "pushed": "2026-12-14",
+        "stars": 6840,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -783,8 +783,8 @@
       "url": "https://www.scummvm.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 2932,
-        "pushed": "2026-12-14",
+        "stars": 2938,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -801,7 +801,7 @@
       "url": "https://www.openra.net",
       "added": "2026-10-29",
       "github": {
-        "stars": 17973,
+        "stars": 17978,
         "pushed": "2026-11-22",
         "archived": false,
         "licence": "GPL-3.0"
@@ -818,7 +818,7 @@
       "repo": "https://github.com/SFTtech/openage",
       "added": "2026-10-29",
       "github": {
-        "stars": 14688,
+        "stars": 14692,
         "pushed": "2026-12-08",
         "archived": false,
         "licence": null
@@ -835,7 +835,7 @@
       "repo": "https://github.com/diasurgical/DevilutionX",
       "added": "2026-10-29",
       "github": {
-        "stars": 10111,
+        "stars": 10113,
         "pushed": "2026-12-11",
         "archived": false,
         "licence": null
@@ -870,8 +870,8 @@
       "url": "https://vcmi.eu",
       "added": "2026-10-29",
       "github": {
-        "stars": 6092,
-        "pushed": "2026-12-14",
+        "stars": 6095,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -887,8 +887,8 @@
       "repo": "https://github.com/bvschaik/julius",
       "added": "2026-10-29",
       "github": {
-        "stars": 3469,
-        "pushed": "2026-12-13",
+        "stars": 3470,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "AGPL-3.0"
       }
@@ -921,8 +921,8 @@
       "repo": "https://github.com/CorsixTH/CorsixTH",
       "added": "2026-10-29",
       "github": {
-        "stars": 4776,
-        "pushed": "2026-12-14",
+        "stars": 4779,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": null
       }
@@ -939,7 +939,7 @@
       "url": "https://openxcom.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 2269,
+        "stars": 2270,
         "pushed": "2026-09-28",
         "archived": false,
         "licence": "GPL-3.0"
@@ -957,8 +957,8 @@
       "url": "https://gemrb.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 1282,
-        "pushed": "2026-12-13",
+        "stars": 1283,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -975,8 +975,8 @@
       "url": "https://exult.info",
       "added": "2026-10-29",
       "github": {
-        "stars": 717,
-        "pushed": "2026-12-14",
+        "stars": 718,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -1009,7 +1009,7 @@
       "repo": "https://github.com/OpenSAGE/OpenSAGE",
       "added": "2026-10-29",
       "github": {
-        "stars": 1663,
+        "stars": 1661,
         "pushed": "2026-03-30",
         "archived": false,
         "licence": null
@@ -1043,8 +1043,8 @@
       "repo": "https://github.com/OpenFodder/openfodder",
       "added": "2026-10-29",
       "github": {
-        "stars": 630,
-        "pushed": "2026-12-14",
+        "stars": 633,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1061,7 +1061,7 @@
       "url": "https://freedoom.github.io",
       "added": "2026-10-29",
       "github": {
-        "stars": 1400,
+        "stars": 1404,
         "pushed": "2026-12-07",
         "archived": false,
         "licence": null
@@ -1078,7 +1078,7 @@
       "repo": "https://github.com/n64decomp/sm64",
       "added": "2026-10-29",
       "github": {
-        "stars": 9013,
+        "stars": 9011,
         "pushed": "2024-02-04",
         "archived": false,
         "licence": "CC0-1.0"
@@ -1095,7 +1095,7 @@
       "repo": "https://github.com/zeldaret/oot",
       "added": "2026-10-29",
       "github": {
-        "stars": 5832,
+        "stars": 5831,
         "pushed": "2026-12-09",
         "archived": false,
         "licence": null
@@ -1112,7 +1112,7 @@
       "repo": "https://github.com/HarbourMasters/Shipwright",
       "added": "2026-10-29",
       "github": {
-        "stars": 6253,
+        "stars": 6255,
         "pushed": "2026-12-13",
         "archived": false,
         "licence": null
@@ -1129,7 +1129,7 @@
       "repo": "https://github.com/2ship2harkinian/2ship2harkinian",
       "added": "2026-10-29",
       "github": {
-        "stars": 2589,
+        "stars": 2591,
         "pushed": "2026-12-01",
         "archived": false,
         "licence": "CC0-1.0"
@@ -1146,7 +1146,7 @@
       "repo": "https://github.com/Zelda64Recomp/Zelda64Recomp",
       "added": "2026-10-29",
       "github": {
-        "stars": 7819,
+        "stars": 7823,
         "pushed": "2026-09-25",
         "archived": false,
         "licence": "GPL-3.0"
@@ -1163,7 +1163,7 @@
       "repo": "https://github.com/perfect-dark-pc-port/perfect_dark",
       "added": "2026-10-29",
       "github": {
-        "stars": 2131,
+        "stars": 2132,
         "pushed": "2026-10-27",
         "archived": false,
         "licence": "MIT"
@@ -1197,7 +1197,7 @@
       "writeup": "https://blog.photopea.com/creating-photopea.html",
       "added": "2026-10-29",
       "github": {
-        "stars": 8560,
+        "stars": 8561,
         "pushed": "2025-06-30",
         "archived": false,
         "licence": null
@@ -1216,8 +1216,8 @@
       "repo": "https://github.com/wine-mirror/wine",
       "added": "2026-10-29",
       "github": {
-        "stars": 4326,
-        "pushed": "2026-12-14",
+        "stars": 4331,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": null
       }
@@ -1235,8 +1235,8 @@
       "repo": "https://github.com/reactos/reactos",
       "added": "2026-10-29",
       "github": {
-        "stars": 18684,
-        "pushed": "2026-12-14",
+        "stars": 18693,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -1255,8 +1255,8 @@
       "repo": "https://github.com/redox-os/redox",
       "added": "2026-11-19",
       "github": {
-        "stars": 16807,
-        "pushed": "2026-12-14",
+        "stars": 16815,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "MIT"
       }
@@ -1274,8 +1274,8 @@
       "repo": "https://github.com/samba-team/samba",
       "added": "2026-10-29",
       "github": {
-        "stars": 1165,
-        "pushed": "2026-12-14",
+        "stars": 1166,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1293,8 +1293,8 @@
       "repo": "https://github.com/haiku/haiku",
       "added": "2026-10-29",
       "github": {
-        "stars": 2400,
-        "pushed": "2026-12-15",
+        "stars": 2403,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": null
       }
@@ -1313,7 +1313,7 @@
       "added": "2026-10-29",
       "github": {
         "stars": 1076,
-        "pushed": "2026-12-11",
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -1350,7 +1350,7 @@
       "repo": "https://github.com/mono/mono",
       "added": "2026-10-29",
       "github": {
-        "stars": 11478,
+        "stars": 11479,
         "pushed": "2024-08-27",
         "archived": false,
         "licence": null
@@ -1388,8 +1388,8 @@
       "repo": "https://github.com/AsahiLinux/linux",
       "added": "2026-10-29",
       "github": {
-        "stars": 3093,
-        "pushed": "2026-12-07",
+        "stars": 3095,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": null
       }
@@ -1418,8 +1418,8 @@
       "featured": true,
       "added": "2026-10-29",
       "github": {
-        "stars": 499580,
-        "pushed": "2026-12-15",
+        "stars": 501498,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "MIT"
       }
@@ -1435,8 +1435,8 @@
       "repo": "https://github.com/NationalSecurityAgency/ghidra",
       "added": "2026-10-29",
       "github": {
-        "stars": 103064,
-        "pushed": "2026-12-11",
+        "stars": 103192,
+        "pushed": "2026-12-15",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -1452,7 +1452,7 @@
       "repo": "https://github.com/LaurieWired/GhidraMCP",
       "added": "2026-10-29",
       "github": {
-        "stars": 12266,
+        "stars": 12280,
         "pushed": "2026-10-10",
         "archived": false,
         "licence": "Apache-2.0"
@@ -1469,7 +1469,7 @@
       "repo": "https://github.com/mrexodia/ida-pro-mcp",
       "added": "2026-10-29",
       "github": {
-        "stars": 13757,
+        "stars": 13763,
         "pushed": "2026-12-02",
         "archived": false,
         "licence": "MIT"
@@ -1486,7 +1486,7 @@
       "repo": "https://github.com/symgraph/GhidrAssist",
       "added": "2026-10-29",
       "github": {
-        "stars": 788,
+        "stars": 789,
         "pushed": "2026-12-12",
         "archived": false,
         "licence": "MIT"
@@ -1503,7 +1503,7 @@
       "repo": "https://github.com/skylot/jadx",
       "added": "2026-10-29",
       "github": {
-        "stars": 52340,
+        "stars": 52368,
         "pushed": "2026-12-14",
         "archived": false,
         "licence": "Apache-2.0"
@@ -1538,7 +1538,7 @@
       "repo": "https://github.com/i12bp8/decomp.wtf",
       "added": "2026-10-29",
       "github": {
-        "stars": 558,
+        "stars": 559,
         "pushed": "2026-10-15",
         "archived": true,
         "licence": "MIT"
@@ -1555,7 +1555,7 @@
       "repo": "https://github.com/N64Recomp/N64Recomp",
       "added": "2026-10-29",
       "github": {
-        "stars": 8476,
+        "stars": 8480,
         "pushed": "2026-11-03",
         "archived": false,
         "licence": "MIT"
@@ -1589,7 +1589,7 @@
       "repo": "https://github.com/ethteck/splat",
       "added": "2026-10-29",
       "github": {
-        "stars": 391,
+        "stars": 392,
         "pushed": "2026-12-01",
         "archived": false,
         "licence": "MIT"
@@ -1606,7 +1606,7 @@
       "repo": "https://github.com/matt-kempster/m2c",
       "added": "2026-10-29",
       "github": {
-        "stars": 687,
+        "stars": 686,
         "pushed": "2026-10-22",
         "archived": false,
         "licence": "GPL-3.0"
@@ -1642,8 +1642,8 @@
       "repo": "https://github.com/kirklandsig/halo2-decompiled",
       "added": "2026-12-08",
       "github": {
-        "stars": 186,
-        "pushed": "2026-12-15",
+        "stars": 187,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1661,8 +1661,8 @@
       "repo": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
       "added": "2026-12-08",
       "github": {
-        "stars": 71,
-        "pushed": "2026-12-15",
+        "stars": 74,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "MIT"
       }
@@ -1681,7 +1681,7 @@
       "url": "https://openrac.dev/",
       "added": "2026-12-08",
       "github": {
-        "stars": 298,
+        "stars": 299,
         "pushed": "2026-12-15",
         "archived": false,
         "licence": null
@@ -1700,7 +1700,7 @@
       "repo": "https://github.com/Yharnam-Hunters/Paleblood",
       "added": "2026-12-08",
       "github": {
-        "stars": 244,
+        "stars": 246,
         "pushed": "2026-12-13",
         "archived": false,
         "licence": "GPL-2.0"
@@ -1719,10 +1719,124 @@
       "url": "https://kuna.noelo.org",
       "added": "2026-12-08",
       "github": {
-        "stars": 1167,
-        "pushed": "2026-12-15",
+        "stars": 1181,
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "cps2recomp",
+      "name": "CPS-2 Recomp",
+      "category": "ai-games",
+      "rebuilds": "Capcom CPS-2 arcade games (1993 to 2003)",
+      "summary": "Translates each game's program ahead of time into C++ and runs it on a purpose-built machine, not an emulator, on macOS, Linux, Windows and Android. The fighting games gain training mode, rollback netplay and widescreen. Most commits are co-written with Claude or Codex.",
+      "ai": "built",
+      "method": "recompilation",
+      "year": 2026,
+      "by": "tmcleroy",
+      "repo": "https://github.com/tmcleroy/cps2recomp",
+      "added": "2026-12-16",
+      "github": {
+        "stars": 359,
+        "pushed": "2026-12-16",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "re-cv-recomp",
+      "name": "Resident Evil Code: Veronica X recomp",
+      "category": "ai-games",
+      "rebuilds": "Resident Evil Code: Veronica X HD (PS3, 2011)",
+      "summary": "A native Windows port of the PS3 release made by static recompilation, with speedrun tools, saves anywhere and custom skins. Bring your own PSN copy. Most commits are co-written with an AI agent.",
+      "ai": "built",
+      "method": "recompilation",
+      "year": 2026,
+      "by": "kastieloficial",
+      "repo": "https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
+      "added": "2026-12-16",
+      "github": {
+        "stars": 255,
+        "pushed": "2026-12-16",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "bof3-pc-port",
+      "name": "Breath of Fire III PC Port",
+      "category": "ai-games",
+      "rebuilds": "Breath of Fire III (PC, 2001)",
+      "summary": "Replaces the buggy 2001 Chinese PC port's executable with a decompiled one that carries no Capcom code, and installs from the PC, PlayStation or PSP release. The author, a database developer, says the project relies heavily on AI for its code.",
+      "ai": "built",
+      "method": "decompilation",
+      "year": 2026,
+      "by": "kerokline",
+      "repo": "https://github.com/kerokline/BreathOfFire3PCPort",
+      "added": "2026-12-16",
+      "github": {
+        "stars": 44,
+        "pushed": "2026-12-16",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "tcnyc-recomp",
+      "name": "NYC REEDux",
+      "category": "ai-games",
+      "rebuilds": "True Crime: New York City (Xbox, 2005)",
+      "summary": "A native Windows and Linux port of the Xbox game, statically recompiled to C++ with Xbox XBE Recomp, adding widescreen, modern upscalers and save fixes. Many commits are co-written with an AI agent.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "year": 2026,
+      "by": "roz1077",
+      "repo": "https://github.com/roz1077/true-crime-new-york-city-recomp",
+      "added": "2026-12-16",
+      "github": {
+        "stars": 105,
+        "pushed": "2026-12-15",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "ssx3-decomp",
+      "name": "SSX 3, decompiled",
+      "category": "decomp",
+      "rebuilds": "SSX 3 (PS2, 2003)",
+      "summary": "Statically recompiles the game to Rust, then replaces it function by function with hand-ported Rust; rendering, sound and input are native. Fully playable. Ships an AGENTS.md for coding agents.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "year": 2026,
+      "by": "Anders Fischer-Nielsen",
+      "repo": "https://github.com/andersfischernielsen/ssx3-decomp",
+      "added": "2026-12-16",
+      "github": {
+        "stars": 70,
+        "pushed": "2026-12-16",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "lain-decomp",
+      "name": "Lain decompilation",
+      "category": "decomp",
+      "rebuilds": "Serial Experiments Lain (PS1, 1998)",
+      "summary": "A 100% matching decompilation in C and MIPS assembly; both discs' executable is rebuilt byte for byte from one source tree.",
+      "ai": "unknown",
+      "method": "decompilation",
+      "year": 2026,
+      "by": "virtualonno",
+      "repo": "https://github.com/virtualonno/lain",
+      "added": "2026-12-16",
+      "github": {
+        "stars": 204,
+        "pushed": "2026-12-16",
+        "archived": false,
+        "licence": null
       }
     }
   ],
@@ -1852,6 +1966,12 @@
       "by": "AIshihzong",
       "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything",
       "note": "Bilingual (EN/中文) list of AI reverse-engineering and rebuild cases, each checked against its sources for whether it really used REA, with an index by the app a project replaces."
+    },
+    {
+      "name": "Awesome Reverse Engineer Anything (maluramichael)",
+      "by": "maluramichael",
+      "url": "https://github.com/maluramichael/awesome-reverse-engineer-anything",
+      "note": "Trending open reverse-engineering projects across apps, games, consoles, protocols and devices, with daily star trends."
     }
   ]
 }
