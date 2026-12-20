@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "refreshed": "2026-12-16",
   "categories": [
     {
@@ -1838,6 +1838,20 @@
         "archived": false,
         "licence": null
       }
+    },
+    {
+      "id": "openallies",
+      "name": "OpenAllies",
+      "category": "ai-games",
+      "rebuilds": "Axis & Allies (PC, 2004)",
+      "summary": "This Rust reimplementation uses Bevy to run campaigns, LAN battles and a scenario editor. It loads maps, models and audio from your own copy of the game with Expanded 16.1 installed.",
+      "ai": "assisted",
+      "method": "reimplementation",
+      "year": 2026,
+      "by": "haskbasirat",
+      "url": "https://playopenallies.com/openallies",
+      "repo": "https://github.com/haskbasirat/OpenAllies",
+      "added": "2026-12-20"
     }
   ],
   "sources": [
