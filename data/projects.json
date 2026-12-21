@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "refreshed": "2026-12-16",
+  "updated": "2026-12-21",
+  "refreshed": "2026-12-21",
   "categories": [
     {
       "id": "craft",
@@ -54,8 +54,8 @@
       "writeup": "https://www.phoronix.com/news/Photocraft-Filmcraft-AI",
       "added": "2026-10-29",
       "github": {
-        "stars": 43818,
-        "pushed": "2026-12-15",
+        "stars": 44059,
+        "pushed": "2026-12-17",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -73,8 +73,8 @@
       "repo": "https://github.com/storytold/photocraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 84756,
-        "pushed": "2026-12-16",
+        "stars": 85357,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -92,8 +92,8 @@
       "repo": "https://github.com/storytold/filmcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 19988,
-        "pushed": "2026-12-16",
+        "stars": 20176,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -111,8 +111,8 @@
       "repo": "https://github.com/storytold/lightcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 17032,
-        "pushed": "2026-12-16",
+        "stars": 17127,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -130,8 +130,8 @@
       "repo": "https://github.com/storytold/vectorcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 12587,
-        "pushed": "2026-12-16",
+        "stars": 12671,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -149,8 +149,8 @@
       "repo": "https://github.com/storytold/effectcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 9898,
-        "pushed": "2026-12-16",
+        "stars": 10022,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -168,8 +168,8 @@
       "repo": "https://github.com/storytold/designcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 5587,
-        "pushed": "2026-12-16",
+        "stars": 5629,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -187,8 +187,8 @@
       "repo": "https://github.com/storytold/pdfcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 23604,
-        "pushed": "2026-12-16",
+        "stars": 24123,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -206,8 +206,8 @@
       "repo": "https://github.com/storytold/anicraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 680,
-        "pushed": "2026-12-16",
+        "stars": 703,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -225,8 +225,8 @@
       "repo": "https://github.com/storytold/figcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 6064,
-        "pushed": "2026-12-16",
+        "stars": 6161,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -244,8 +244,8 @@
       "repo": "https://github.com/storytold/wordcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 19376,
-        "pushed": "2026-12-16",
+        "stars": 19552,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -263,8 +263,8 @@
       "repo": "https://github.com/storytold/gridcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 8212,
-        "pushed": "2026-12-16",
+        "stars": 8300,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -282,8 +282,8 @@
       "repo": "https://github.com/storytold/deckcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 5191,
-        "pushed": "2026-12-16",
+        "stars": 5237,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -301,8 +301,8 @@
       "repo": "https://github.com/storytold/cadcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 9064,
-        "pushed": "2026-12-16",
+        "stars": 9179,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -320,8 +320,8 @@
       "repo": "https://github.com/storytold/soundcraft",
       "added": "2026-10-29",
       "github": {
-        "stars": 4809,
-        "pushed": "2026-12-16",
+        "stars": 4864,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -340,8 +340,8 @@
       "writeup": "https://blog.cloudflare.com/vinext/",
       "added": "2026-10-29",
       "github": {
-        "stars": 9470,
-        "pushed": "2026-12-16",
+        "stars": 9484,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "MIT"
       }
@@ -360,7 +360,7 @@
       "writeup": "https://www.anthropic.com/engineering/building-c-compiler",
       "added": "2026-10-29",
       "github": {
-        "stars": 2856,
+        "stars": 2857,
         "pushed": "2026-02-05",
         "archived": false,
         "licence": "CC0-1.0"
@@ -400,8 +400,8 @@
       "writeup": "https://ladybird.org/posts/adopting-rust/",
       "added": "2026-10-29",
       "github": {
-        "stars": 71951,
-        "pushed": "2026-12-16",
+        "stars": 72531,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "BSD-2-Clause"
       }
@@ -420,8 +420,8 @@
       "writeup": "https://emilstenstrom.github.io/justhtml/correctness.html",
       "added": "2026-10-29",
       "github": {
-        "stars": 1165,
-        "pushed": "2026-12-13",
+        "stars": 1168,
+        "pushed": "2026-12-19",
         "archived": false,
         "licence": null
       }
@@ -480,7 +480,7 @@
       "writeup": "https://malisper.me/pgrust-rebuilding-postgres-in-rust-with-ai/",
       "added": "2026-11-16",
       "github": {
-        "stars": 6715,
+        "stars": 6868,
         "pushed": "2026-11-18",
         "archived": false,
         "licence": "AGPL-3.0"
@@ -500,8 +500,8 @@
       "repo": "https://github.com/tangency-labs/solidcore",
       "added": "2026-11-19",
       "github": {
-        "stars": 588,
-        "pushed": "2026-12-16",
+        "stars": 596,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -519,8 +519,8 @@
       "repo": "https://github.com/leag1234/elixiroffice",
       "added": "2026-12-02",
       "github": {
-        "stars": 1008,
-        "pushed": "2026-12-16",
+        "stars": 1016,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "AGPL-3.0"
       }
@@ -577,8 +577,8 @@
       "repo": "https://github.com/tangosdev/sm64ds-decomp",
       "added": "2026-10-29",
       "github": {
-        "stars": 294,
-        "pushed": "2026-12-04",
+        "stars": 295,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "MIT"
       }
@@ -596,7 +596,7 @@
       "repo": "https://github.com/doldecomp/melee",
       "added": "2026-10-29",
       "github": {
-        "stars": 2490,
+        "stars": 2492,
         "pushed": "2026-12-03",
         "archived": false,
         "licence": null
@@ -635,7 +635,7 @@
       "writeup": "https://github.com/Druthulu/BFM-decomp/blob/main/docs/story.md",
       "added": "2026-10-29",
       "github": {
-        "stars": 103,
+        "stars": 104,
         "pushed": "2026-12-08",
         "archived": false,
         "licence": "AGPL-3.0"
@@ -673,7 +673,7 @@
       "repo": "https://github.com/carl0srmz/littleplanet",
       "added": "2026-10-29",
       "github": {
-        "stars": 56,
+        "stars": 57,
         "pushed": "2026-11-19",
         "archived": false,
         "licence": null
@@ -692,8 +692,8 @@
       "repo": "https://github.com/PipeKnight/drig-race-driver",
       "added": "2026-12-02",
       "github": {
-        "stars": 56,
-        "pushed": "2026-12-16",
+        "stars": 67,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -712,7 +712,7 @@
       "added": "2026-12-02",
       "github": {
         "stars": 3,
-        "pushed": "2026-12-15",
+        "pushed": "2026-12-16",
         "archived": false,
         "licence": "MIT"
       }
@@ -729,8 +729,8 @@
       "url": "https://openrct2.io",
       "added": "2026-10-29",
       "github": {
-        "stars": 16690,
-        "pushed": "2026-12-16",
+        "stars": 16708,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -747,8 +747,8 @@
       "url": "https://www.openttd.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 8598,
-        "pushed": "2026-12-16",
+        "stars": 8615,
+        "pushed": "2026-12-19",
         "archived": false,
         "licence": null
       }
@@ -765,8 +765,8 @@
       "url": "https://openmw.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 6840,
-        "pushed": "2026-12-15",
+        "stars": 6852,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -783,8 +783,8 @@
       "url": "https://www.scummvm.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 2938,
-        "pushed": "2026-12-16",
+        "stars": 2946,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -801,8 +801,8 @@
       "url": "https://www.openra.net",
       "added": "2026-10-29",
       "github": {
-        "stars": 17978,
-        "pushed": "2026-11-22",
+        "stars": 17995,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -818,8 +818,8 @@
       "repo": "https://github.com/SFTtech/openage",
       "added": "2026-10-29",
       "github": {
-        "stars": 14692,
-        "pushed": "2026-12-08",
+        "stars": 14702,
+        "pushed": "2026-12-17",
         "archived": false,
         "licence": null
       }
@@ -835,8 +835,8 @@
       "repo": "https://github.com/diasurgical/DevilutionX",
       "added": "2026-10-29",
       "github": {
-        "stars": 10113,
-        "pushed": "2026-12-11",
+        "stars": 10124,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": null
       }
@@ -852,8 +852,8 @@
       "repo": "https://github.com/ihhub/fheroes2",
       "added": "2026-10-29",
       "github": {
-        "stars": 3763,
-        "pushed": "2026-12-07",
+        "stars": 3771,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -870,8 +870,8 @@
       "url": "https://vcmi.eu",
       "added": "2026-10-29",
       "github": {
-        "stars": 6095,
-        "pushed": "2026-12-15",
+        "stars": 6109,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -887,8 +887,8 @@
       "repo": "https://github.com/bvschaik/julius",
       "added": "2026-10-29",
       "github": {
-        "stars": 3470,
-        "pushed": "2026-12-15",
+        "stars": 3474,
+        "pushed": "2026-12-19",
         "archived": false,
         "licence": "AGPL-3.0"
       }
@@ -904,8 +904,8 @@
       "repo": "https://github.com/Keriew/augustus",
       "added": "2026-10-29",
       "github": {
-        "stars": 2171,
-        "pushed": "2026-12-14",
+        "stars": 2176,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "AGPL-3.0"
       }
@@ -921,8 +921,8 @@
       "repo": "https://github.com/CorsixTH/CorsixTH",
       "added": "2026-10-29",
       "github": {
-        "stars": 4779,
-        "pushed": "2026-12-16",
+        "stars": 4785,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -957,8 +957,8 @@
       "url": "https://gemrb.org",
       "added": "2026-10-29",
       "github": {
-        "stars": 1283,
-        "pushed": "2026-12-15",
+        "stars": 1287,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -975,8 +975,8 @@
       "url": "https://exult.info",
       "added": "2026-10-29",
       "github": {
-        "stars": 718,
-        "pushed": "2026-12-16",
+        "stars": 719,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -992,7 +992,7 @@
       "repo": "https://github.com/XProger/OpenLara",
       "added": "2026-10-29",
       "github": {
-        "stars": 5177,
+        "stars": 5183,
         "pushed": "2026-07-26",
         "archived": false,
         "licence": "BSD-2-Clause"
@@ -1009,7 +1009,7 @@
       "repo": "https://github.com/OpenSAGE/OpenSAGE",
       "added": "2026-10-29",
       "github": {
-        "stars": 1661,
+        "stars": 1664,
         "pushed": "2026-03-30",
         "archived": false,
         "licence": null
@@ -1026,7 +1026,7 @@
       "repo": "https://github.com/falltergeist/falltergeist",
       "added": "2026-10-29",
       "github": {
-        "stars": 883,
+        "stars": 885,
         "pushed": "2023-01-05",
         "archived": false,
         "licence": "GPL-3.0"
@@ -1043,8 +1043,8 @@
       "repo": "https://github.com/OpenFodder/openfodder",
       "added": "2026-10-29",
       "github": {
-        "stars": 633,
-        "pushed": "2026-12-16",
+        "stars": 636,
+        "pushed": "2026-12-17",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1061,8 +1061,8 @@
       "url": "https://freedoom.github.io",
       "added": "2026-10-29",
       "github": {
-        "stars": 1404,
-        "pushed": "2026-12-07",
+        "stars": 1408,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -1078,7 +1078,7 @@
       "repo": "https://github.com/n64decomp/sm64",
       "added": "2026-10-29",
       "github": {
-        "stars": 9011,
+        "stars": 9018,
         "pushed": "2024-02-04",
         "archived": false,
         "licence": "CC0-1.0"
@@ -1095,7 +1095,7 @@
       "repo": "https://github.com/zeldaret/oot",
       "added": "2026-10-29",
       "github": {
-        "stars": 5831,
+        "stars": 5834,
         "pushed": "2026-12-09",
         "archived": false,
         "licence": null
@@ -1112,8 +1112,8 @@
       "repo": "https://github.com/HarbourMasters/Shipwright",
       "added": "2026-10-29",
       "github": {
-        "stars": 6255,
-        "pushed": "2026-12-13",
+        "stars": 6272,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": null
       }
@@ -1129,7 +1129,7 @@
       "repo": "https://github.com/2ship2harkinian/2ship2harkinian",
       "added": "2026-10-29",
       "github": {
-        "stars": 2591,
+        "stars": 2598,
         "pushed": "2026-12-01",
         "archived": false,
         "licence": "CC0-1.0"
@@ -1146,7 +1146,7 @@
       "repo": "https://github.com/Zelda64Recomp/Zelda64Recomp",
       "added": "2026-10-29",
       "github": {
-        "stars": 7823,
+        "stars": 7833,
         "pushed": "2026-09-25",
         "archived": false,
         "licence": "GPL-3.0"
@@ -1163,7 +1163,7 @@
       "repo": "https://github.com/perfect-dark-pc-port/perfect_dark",
       "added": "2026-10-29",
       "github": {
-        "stars": 2132,
+        "stars": 2136,
         "pushed": "2026-10-27",
         "archived": false,
         "licence": "MIT"
@@ -1197,7 +1197,7 @@
       "writeup": "https://blog.photopea.com/creating-photopea.html",
       "added": "2026-10-29",
       "github": {
-        "stars": 8561,
+        "stars": 8569,
         "pushed": "2025-06-30",
         "archived": false,
         "licence": null
@@ -1216,8 +1216,8 @@
       "repo": "https://github.com/wine-mirror/wine",
       "added": "2026-10-29",
       "github": {
-        "stars": 4331,
-        "pushed": "2026-12-15",
+        "stars": 4334,
+        "pushed": "2026-12-18",
         "archived": false,
         "licence": null
       }
@@ -1235,8 +1235,8 @@
       "repo": "https://github.com/reactos/reactos",
       "added": "2026-10-29",
       "github": {
-        "stars": 18693,
-        "pushed": "2026-12-15",
+        "stars": 18702,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -1255,8 +1255,8 @@
       "repo": "https://github.com/redox-os/redox",
       "added": "2026-11-19",
       "github": {
-        "stars": 16815,
-        "pushed": "2026-12-16",
+        "stars": 16836,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "MIT"
       }
@@ -1274,8 +1274,8 @@
       "repo": "https://github.com/samba-team/samba",
       "added": "2026-10-29",
       "github": {
-        "stars": 1166,
-        "pushed": "2026-12-16",
+        "stars": 1167,
+        "pushed": "2026-12-17",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1293,8 +1293,8 @@
       "repo": "https://github.com/haiku/haiku",
       "added": "2026-10-29",
       "github": {
-        "stars": 2403,
-        "pushed": "2026-12-16",
+        "stars": 2406,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": null
       }
@@ -1332,7 +1332,7 @@
       "added": "2026-10-29",
       "github": {
         "stars": 526,
-        "pushed": "2026-12-13",
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -1350,7 +1350,7 @@
       "repo": "https://github.com/mono/mono",
       "added": "2026-10-29",
       "github": {
-        "stars": 11479,
+        "stars": 11480,
         "pushed": "2024-08-27",
         "archived": false,
         "licence": null
@@ -1388,8 +1388,8 @@
       "repo": "https://github.com/AsahiLinux/linux",
       "added": "2026-10-29",
       "github": {
-        "stars": 3095,
-        "pushed": "2026-12-15",
+        "stars": 3097,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -1418,8 +1418,8 @@
       "featured": true,
       "added": "2026-10-29",
       "github": {
-        "stars": 501498,
-        "pushed": "2026-12-16",
+        "stars": 506129,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "MIT"
       }
@@ -1435,8 +1435,8 @@
       "repo": "https://github.com/NationalSecurityAgency/ghidra",
       "added": "2026-10-29",
       "github": {
-        "stars": 103192,
-        "pushed": "2026-12-15",
+        "stars": 103614,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -1452,7 +1452,7 @@
       "repo": "https://github.com/LaurieWired/GhidraMCP",
       "added": "2026-10-29",
       "github": {
-        "stars": 12280,
+        "stars": 12361,
         "pushed": "2026-10-10",
         "archived": false,
         "licence": "Apache-2.0"
@@ -1469,7 +1469,7 @@
       "repo": "https://github.com/mrexodia/ida-pro-mcp",
       "added": "2026-10-29",
       "github": {
-        "stars": 13763,
+        "stars": 13829,
         "pushed": "2026-12-02",
         "archived": false,
         "licence": "MIT"
@@ -1486,7 +1486,7 @@
       "repo": "https://github.com/symgraph/GhidrAssist",
       "added": "2026-10-29",
       "github": {
-        "stars": 789,
+        "stars": 792,
         "pushed": "2026-12-12",
         "archived": false,
         "licence": "MIT"
@@ -1503,7 +1503,7 @@
       "repo": "https://github.com/skylot/jadx",
       "added": "2026-10-29",
       "github": {
-        "stars": 52368,
+        "stars": 52411,
         "pushed": "2026-12-14",
         "archived": false,
         "licence": "Apache-2.0"
@@ -1521,8 +1521,8 @@
       "repo": "https://github.com/decompme/decomp.me",
       "added": "2026-10-29",
       "github": {
-        "stars": 670,
-        "pushed": "2026-12-12",
+        "stars": 671,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "MIT"
       }
@@ -1538,7 +1538,7 @@
       "repo": "https://github.com/i12bp8/decomp.wtf",
       "added": "2026-10-29",
       "github": {
-        "stars": 559,
+        "stars": 560,
         "pushed": "2026-10-15",
         "archived": true,
         "licence": "MIT"
@@ -1555,7 +1555,7 @@
       "repo": "https://github.com/N64Recomp/N64Recomp",
       "added": "2026-10-29",
       "github": {
-        "stars": 8480,
+        "stars": 8487,
         "pushed": "2026-11-03",
         "archived": false,
         "licence": "MIT"
@@ -1572,7 +1572,7 @@
       "repo": "https://github.com/encounter/objdiff",
       "added": "2026-10-29",
       "github": {
-        "stars": 630,
+        "stars": 634,
         "pushed": "2026-10-19",
         "archived": false,
         "licence": "Apache-2.0"
@@ -1606,7 +1606,7 @@
       "repo": "https://github.com/matt-kempster/m2c",
       "added": "2026-10-29",
       "github": {
-        "stars": 686,
+        "stars": 687,
         "pushed": "2026-10-22",
         "archived": false,
         "licence": "GPL-3.0"
@@ -1623,7 +1623,7 @@
       "repo": "https://github.com/simonlindholm/decomp-permuter",
       "added": "2026-10-29",
       "github": {
-        "stars": 250,
+        "stars": 252,
         "pushed": "2026-11-10",
         "archived": false,
         "licence": "MIT"
@@ -1642,8 +1642,8 @@
       "repo": "https://github.com/kirklandsig/halo2-decompiled",
       "added": "2026-12-08",
       "github": {
-        "stars": 187,
-        "pushed": "2026-12-16",
+        "stars": 198,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1661,8 +1661,8 @@
       "repo": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
       "added": "2026-12-08",
       "github": {
-        "stars": 74,
-        "pushed": "2026-12-16",
+        "stars": 79,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "MIT"
       }
@@ -1681,8 +1681,8 @@
       "url": "https://openrac.dev/",
       "added": "2026-12-08",
       "github": {
-        "stars": 299,
-        "pushed": "2026-12-15",
+        "stars": 311,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -1701,7 +1701,7 @@
       "added": "2026-12-08",
       "github": {
         "stars": 246,
-        "pushed": "2026-12-13",
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "GPL-2.0"
       }
@@ -1719,8 +1719,8 @@
       "url": "https://kuna.noelo.org",
       "added": "2026-12-08",
       "github": {
-        "stars": 1181,
-        "pushed": "2026-12-16",
+        "stars": 1320,
+        "pushed": "2026-12-19",
         "archived": false,
         "licence": "Apache-2.0"
       }
@@ -1738,8 +1738,8 @@
       "repo": "https://github.com/tmcleroy/cps2recomp",
       "added": "2026-12-16",
       "github": {
-        "stars": 359,
-        "pushed": "2026-12-16",
+        "stars": 375,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "GPL-3.0"
       }
@@ -1757,8 +1757,8 @@
       "repo": "https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
       "added": "2026-12-16",
       "github": {
-        "stars": 255,
-        "pushed": "2026-12-16",
+        "stars": 262,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": "MIT"
       }
@@ -1776,8 +1776,8 @@
       "repo": "https://github.com/kerokline/BreathOfFire3PCPort",
       "added": "2026-12-16",
       "github": {
-        "stars": 44,
-        "pushed": "2026-12-16",
+        "stars": 45,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -1795,8 +1795,8 @@
       "repo": "https://github.com/roz1077/true-crime-new-york-city-recomp",
       "added": "2026-12-16",
       "github": {
-        "stars": 105,
-        "pushed": "2026-12-15",
+        "stars": 109,
+        "pushed": "2026-12-20",
         "archived": false,
         "licence": null
       }
@@ -1814,8 +1814,8 @@
       "repo": "https://github.com/andersfischernielsen/ssx3-decomp",
       "added": "2026-12-16",
       "github": {
-        "stars": 70,
-        "pushed": "2026-12-16",
+        "stars": 74,
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": "MIT"
       }
@@ -1834,7 +1834,7 @@
       "added": "2026-12-16",
       "github": {
         "stars": 204,
-        "pushed": "2026-12-16",
+        "pushed": "2026-12-21",
         "archived": false,
         "licence": null
       }
@@ -1851,7 +1851,1221 @@
       "by": "haskbasirat",
       "url": "https://playopenallies.com/openallies",
       "repo": "https://github.com/haskbasirat/OpenAllies",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "github": {
+        "stars": 7,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "MPL-2.0"
+      }
+    },
+    {
+      "id": "diplay",
+      "name": "DiPlay",
+      "category": "ai-software",
+      "rebuilds": "Apple CarPlay receiver",
+      "summary": "An independent CarPlay receiver app for compatible BYD Android head units, wired and wireless, in a public preview. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "shihabal3amri",
+      "repo": "https://github.com/shihabal3amri/DiPlay",
+      "url": "https://shihabal3amri.github.io/DiPlay/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 14834,
+        "pushed": "2026-12-04",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "aare",
+      "name": "AARE",
+      "category": "ai-software",
+      "rebuilds": "Android Auto (phone side)",
+      "summary": "An open-source reimplementation of the phone side of Android Auto. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "prototux",
+      "repo": "https://github.com/prototux/AARE",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 826,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "uu-remote-linux",
+      "name": "UU Remote Linux host",
+      "category": "ai-software",
+      "rebuilds": "NetEase UU Remote host (Linux)",
+      "summary": "An unofficial Linux host for NetEase's UU Remote desktop app, written before NetEase shipped one. The author says it was made with Claude and Codex.",
+      "ai": "assisted",
+      "method": "reimplementation",
+      "by": "VallierDev",
+      "repo": "https://github.com/VallierDev/uu-remote-linux",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1115,
+        "pushed": "2026-12-19",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "rec-rs",
+      "name": "rec-rs",
+      "category": "ai-software",
+      "rebuilds": "OBS Studio (recording)",
+      "summary": "A fast macOS screen and camera recorder in Rust, reverse engineered clean-room from OBS Studio's behaviour with REA and Claude Code. Records screen, system audio, microphone and webcam into one file.",
+      "ai": "built",
+      "method": "clean-room",
+      "by": "michaelshimeles",
+      "repo": "https://github.com/michaelshimeles/rec-rs",
+      "url": "https://rec-rs.vercel.app",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 144,
+        "pushed": "2026-12-14",
+        "archived": false,
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "sketch-paper",
+      "name": "sketch",
+      "category": "ai-software",
+      "rebuilds": "Paper (design canvas)",
+      "summary": "A native Rust infinite canvas for design and whiteboarding, modelled clean-room on the behaviour of Paper with REA and Claude Code.",
+      "ai": "assisted",
+      "method": "clean-room",
+      "by": "michaelshimeles",
+      "repo": "https://github.com/michaelshimeles/sketch",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 121,
+        "pushed": "2026-10-22",
+        "archived": false,
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "category": "ai-software",
+      "rebuilds": "Mac OS X 10.6 Snow Leopard app runtime",
+      "summary": "Runs applications from Mac OS X 10.6 on other systems without a virtual machine, the way Wine runs Windows programs. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "reimplementation",
+      "by": "unixzii",
+      "repo": "https://github.com/unixzii/Champagne",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 111,
+        "pushed": "2026-10-21",
+        "archived": false,
+        "licence": "LGPL-2.1"
+      }
+    },
+    {
+      "id": "openghub",
+      "name": "OpenGHub",
+      "category": "ai-software",
+      "rebuilds": "Logitech G HUB",
+      "summary": "A Linux-native reimplementation of Logitech G HUB that talks HID++ 2.0 to the devices directly: DPI, lighting, macros, on-board profiles, racing wheels and firmware updates. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "reimplementation",
+      "by": "Slyvan25",
+      "repo": "https://github.com/Slyvan25/OpenGHub",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 60,
+        "pushed": "2026-11-10",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "benilla",
+      "name": "benilla",
+      "category": "ai-games",
+      "rebuilds": "World of Warcraft 1.12.1 client (PC, 2006)",
+      "summary": "A complete WoW 1.12.1 client written from scratch in Rust and Bevy: questing, raids, battlegrounds, guilds and the auction house, on the stock interface with your addons, over the original protocol. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "benilla-dev",
+      "repo": "https://github.com/benilla-dev/benilla",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1014,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "benilla-wotlk",
+      "name": "Benilla-WotLK",
+      "category": "ai-games",
+      "rebuilds": "World of Warcraft 3.3.5a client (PC, 2010)",
+      "summary": "Grew out of benilla into a standalone Rust and Bevy client for Wrath of the Lich King 3.3.5a that connects to compatible servers. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "Onixaz",
+      "repo": "https://github.com/Onixaz/benilla-wotlk",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 112,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "decompdecomp",
+      "name": "decompdecomp",
+      "category": "tools",
+      "rebuilds": "AI game decompilation app",
+      "summary": "A desktop app where coding agents decompile games you own into C or C++; a function counts only when the original compiler rebuilds it byte for byte. Works with Claude Code, Codex, Cursor and others.",
+      "ai": "assisted",
+      "method": "tool",
+      "by": "n-delic",
+      "repo": "https://github.com/n-delic/decompdecomp",
+      "url": "https://decomp.ndelic.com/",
+      "added": "2026-12-21",
+      "github": {
+        "stars": 294,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "AGPL-3.0"
+      }
+    },
+    {
+      "id": "portpipeline",
+      "name": "PortPipeline",
+      "category": "tools",
+      "rebuilds": "Agent-guided console porting pipeline",
+      "summary": "Translates Dreamcast, Saturn, GameCube, Xbox and Xbox 360 machine code into readable C one function at a time, with an emulator-backed judge proving equivalent behaviour, then builds native Windows ports.",
+      "ai": "assisted",
+      "method": "tool",
+      "by": "GeneralAtrox",
+      "repo": "https://github.com/GeneralAtrox/PortPipeline",
+      "added": "2026-12-21",
+      "github": {
+        "stars": 64,
+        "pushed": "2026-12-17",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "s2arm",
+      "name": "S2Arm",
+      "category": "tools",
+      "rebuilds": "Switch games on iPhone, iPad, Mac and Android",
+      "summary": "Rewrites Switch game code to native ARM64 and sends graphics straight to Metal or Vulkan, in one app for your whole library. Bring your own games and keys. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "tool",
+      "by": "jhaizhou-ops",
+      "repo": "https://github.com/jhaizhou-ops/S2Arm",
+      "url": "https://s2arm.com",
+      "added": "2026-12-21",
+      "github": {
+        "stars": 5190,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "macnativegames",
+      "name": "MacNativeGames",
+      "category": "ai-games",
+      "rebuilds": "Zelda: Tears of the Kingdom and Breath of the Wild (Switch)",
+      "summary": "Runs your own copies natively on Apple silicon Mac, iPhone and iPad: the games' ARM64 code runs directly, with NVN rebuilt on Metal. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "ly05010419",
+      "repo": "https://github.com/ly05010419/MacNativeGames",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 8784,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "totk-pc-recomp",
+      "name": "TotK Recomp",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: Tears of the Kingdom (Switch, 2023)",
+      "summary": "A static recompilation to native Windows and Linux with a Vulkan renderer; playable, with bugs still expected. The README says most of the code is written by Claude Code under the maintainer's direction.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "valentderah",
+      "repo": "https://github.com/valentderah/totk-pc-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 9335,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "ultratears",
+      "name": "UltraTears",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: Tears of the Kingdom (Switch, 2023)",
+      "summary": "Another static recompilation of TotK 1.4.3, for Windows, Linux and the Steam Deck, with shaders and textures prepared at build time. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "kuraeow",
+      "repo": "https://github.com/kuraeow/ultratears",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1004,
+        "pushed": "2026-11-23",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "savage-wind-recomp",
+      "name": "Savage Wind Recomp",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: Breath of the Wild (Switch, 2017)",
+      "summary": "A work-in-progress static recompilation of BotW 1.9.0 for Windows, Linux and Apple silicon Macs. The README says it is written by Claude through Claude Code, directed and tested by a human.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "Revivedx",
+      "repo": "https://github.com/Revivedx/SavageWindRecomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 6142,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "botw-recomp-android",
+      "name": "BOTW Recomp Android",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: Breath of the Wild (Switch, 2017)",
+      "summary": "A port of BotW to Android phones by static recompilation, not emulation. The README says it is made almost entirely with Claude Code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "mamcjr",
+      "repo": "https://github.com/mamcjr/BOTWRecompAndroid",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1434,
+        "pushed": "2026-12-18",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "las-recomp",
+      "name": "LAS Recomp",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: Link's Awakening (Switch, 2019)",
+      "summary": "A static recompilation to native Windows, macOS, Linux, Android and iOS, in beta. The README says its code is written and maintained by Claude through Claude Code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "peiikai",
+      "repo": "https://github.com/peiikai/LASRecomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 2746,
+        "pushed": "2026-12-19",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "zelda-ww-hd-recomp",
+      "name": "Zelda Wind Waker HD Recomp",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: The Wind Waker HD (Wii U, 2013)",
+      "summary": "A static recompilation of the Wii U release for macOS, Linux, Windows and Android, where a setup app builds the game on the phone. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "ZeldaWWHDRecomp",
+      "repo": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 2050,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "MPL-2.0"
+      }
+    },
+    {
+      "id": "ocarina-recomp",
+      "name": "Ocarina Recomp",
+      "category": "ai-games",
+      "rebuilds": "The Legend of Zelda: Ocarina of Time (Switch 2 release)",
+      "summary": "Translates the game's code to C and compiles it as a Windows program, with the Switch 2 graphics converted to Vulkan, all built on your PC from your own copy. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "sostenesfreitas",
+      "repo": "https://github.com/sostenesfreitas/ocarina-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1265,
+        "pushed": "2026-11-11",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "mkw-recomp",
+      "name": "Mario Kart World Recomp",
+      "category": "ai-games",
+      "rebuilds": "Mario Kart World (Switch 2, 2025)",
+      "summary": "Translates the game's AArch64 code to C ahead of time and builds a native Linux and Windows program from your own dump. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "adriadam10",
+      "repo": "https://github.com/adriadam10/mkw-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 2275,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "super-odyssey-recomp",
+      "name": "Super Odyssey PC Recomp",
+      "category": "ai-games",
+      "rebuilds": "Super Mario Odyssey (Switch, 2017)",
+      "summary": "A native port for Windows, Linux and the Steam Deck, with an experimental Mac build, made by static recompilation. The README says AI agents, mostly Claude, write the code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "Simon3Sarkis",
+      "repo": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 981,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "ssbu-recomp",
+      "name": "OpenSmash-Ultimate",
+      "category": "ai-games",
+      "rebuilds": "Super Smash Bros. Ultimate (Switch, 2018)",
+      "summary": "A native Windows port by static recompilation, with a Vulkan renderer and fighters as readable C++; online play and rollback are in progress. The author says almost all the code is written by Claude under their direction.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "OpenSmash-Ultimate",
+      "repo": "https://github.com/OpenSmash-Ultimate/ssbu-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 657,
+        "pushed": "2026-12-15",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "b2recomp",
+      "name": "B2recomp",
+      "category": "ai-games",
+      "rebuilds": "Bayonetta 2 (Switch, 2018)",
+      "summary": "Translates the Switch version's AArch64 code to C on your own PC and builds a native Windows game from your dump. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "K0NL",
+      "repo": "https://github.com/K0NL/B2recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 681,
+        "pushed": "2026-12-12",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "melee-pc",
+      "name": "melee-pc",
+      "category": "ai-games",
+      "rebuilds": "Super Smash Bros. Melee (GameCube, 2001)",
+      "summary": "A native PC port built from the doldecomp matching decompilation, in beta, with LAN, friend codes and ranked rollback online in development. Some commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "port",
+      "by": "999sian",
+      "repo": "https://github.com/999sian/melee-pc",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 638,
+        "pushed": "2026-10-20",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "iss-pc",
+      "name": "inFAMOUS Second Son PC",
+      "category": "ai-games",
+      "rebuilds": "inFAMOUS Second Son (PS4, 2014)",
+      "summary": "Runs the game's original code natively on the CPU, with the PS4 system reimplemented and the GPU translated to Vulkan; playable, in development. First Light runs too. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "HayatoG",
+      "repo": "https://github.com/HayatoG/iss_pc",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1373,
+        "pushed": "2026-12-17",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "tlg-pc",
+      "name": "The Last Guardian PC",
+      "category": "ai-games",
+      "rebuilds": "The Last Guardian (PS4, 2016)",
+      "summary": "A native Linux and Windows port on the same core as the inFAMOUS port: stable 30 FPS, optional 60, mouse and keyboard, from your own dump. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "HayatoG",
+      "repo": "https://github.com/HayatoG/tlg_pc",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 634,
+        "pushed": "2026-12-17",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "demons-souls-recomp",
+      "name": "Demon's Souls Recomp",
+      "category": "ai-games",
+      "rebuilds": "Demon's Souls (PS3, 2009)",
+      "summary": "Recompiles the game's PPU and SPU code to C and C++ with ps3recomp and runs it natively with Direct3D 12, Vulkan or Metal. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "timboat",
+      "repo": "https://github.com/timboat/demons-souls-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 323,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "gow-ascension-recomp",
+      "name": "God of War: Ascension Recomp",
+      "category": "ai-games",
+      "rebuilds": "God of War: Ascension (PS3, 2013)",
+      "summary": "A static recompilation of the PS3 game to native Windows, with single player and community online multiplayer. Some commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "bc160201983",
+      "repo": "https://github.com/bc160201983/GoW-Ascension-Recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 342,
+        "pushed": "2026-12-19",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "god-of-war-recomp",
+      "name": "God of War Recomp",
+      "category": "ai-games",
+      "rebuilds": "God of War (PS2, 2005)",
+      "summary": "A native PC port that statically recompiles the game's MIPS code to C++ with PS2Recomp. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "KIexster",
+      "repo": "https://github.com/KIexster/god-of-war-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 242,
+        "pushed": "2026-11-06",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "gta-vcs-recomp",
+      "name": "GTA: Vice City Stories Recomp",
+      "category": "ai-games",
+      "rebuilds": "Grand Theft Auto: Vice City Stories (PS2, 2007)",
+      "summary": "Recompiles the PS2 executable into C++ for native Windows (Direct3D 11) and Linux (Vulkan). Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "gothamor",
+      "repo": "https://github.com/gothamor/gta-vcs-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 876,
+        "pushed": "2026-11-27",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "dq8-recompiled",
+      "name": "DQ8 Recompiled",
+      "category": "ai-games",
+      "rebuilds": "Dragon Quest VIII (PS2, 2004)",
+      "summary": "An experimental native PC and Mac port built with PS2Recomp, translating the game's MIPS code to C++ on your machine. Some commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "Sinan-Karakaya",
+      "repo": "https://github.com/Sinan-Karakaya/DQ8-Recompiled",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 159,
+        "pushed": "2026-12-07",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "yakumo",
+      "name": "Yakumo",
+      "category": "ai-games",
+      "rebuilds": "Monster Hunter Portable 3rd HD (PSP/PS3, 2011)",
+      "summary": "A native port made by static recompilation of the PSP code to C++, running on a reimplementation of the PSP system software with Vulkan and SDL3. Many commits are co-written with Codex and Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "TeamGDB",
+      "repo": "https://github.com/TeamGDB/Yakumo",
+      "url": "https://teamgdb.github.io/Yakumo/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 663,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "hells-gate-recomp",
+      "name": "Hell's Gate",
+      "category": "ai-games",
+      "rebuilds": "Dante's Inferno (Xbox 360, 2010)",
+      "summary": "A PC port built with the ReXGlue SDK, translating the Xbox 360 PowerPC executable into portable C++. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "florinp93",
+      "repo": "https://github.com/florinp93/hells-gate-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1045,
+        "pushed": "2026-12-07",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "speedbreaker",
+      "name": "SpeedBreaker",
+      "category": "ai-games",
+      "rebuilds": "Need for Speed: Most Wanted (Xbox 360, 2005)",
+      "summary": "A static recompilation for Steam Deck, Linux and Mac, with an experimental iPhone and iPad build. Bring your own disc. Some commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "SpeedBreakerProject",
+      "repo": "https://github.com/SpeedBreakerProject/speedbreaker",
+      "url": "https://projectugarte.com/speedbreaker/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 779,
+        "pushed": "2026-12-04",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "takedawn",
+      "name": "Takedawn",
+      "category": "ai-games",
+      "rebuilds": "Burnout 3: Takedown (Xbox, 2004)",
+      "summary": "A static recompilation of the original Xbox version for Mac, Windows, Linux, the Steam Deck and Android handhelds. The author says Claude does much of the typing.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "xenophobentx",
+      "repo": "https://github.com/xenophobentx/takedawn",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 721,
+        "pushed": "2026-11-06",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "downpour-recomp",
+      "name": "Downpour Recomp",
+      "category": "ai-games",
+      "rebuilds": "Silent Hill: Downpour (Xbox 360, 2012)",
+      "summary": "A native Windows port by static recompilation, stable at v1.0, with 60 FPS, DualSense triggers and an installer that extracts your own ISO. Developed with Claude Code alongside hands-on reverse engineering.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "LittleBitUA",
+      "repo": "https://github.com/LittleBitUA/DownpourRecomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 384,
+        "pushed": "2026-09-02",
+        "archived": false,
+        "licence": "BSD-3-Clause"
+      }
+    },
+    {
+      "id": "dp-recomp",
+      "name": "DPRecomp",
+      "category": "ai-games",
+      "rebuilds": "Deadly Premonition (Xbox 360, 2010)",
+      "summary": "A native Windows port by static recompilation with a DirectX 12 renderer, 60 FPS, mouse look and FSR 3. Developed with Claude through Claude Code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "LittleBitUA",
+      "repo": "https://github.com/LittleBitUA/DPRecomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 204,
+        "pushed": "2026-11-18",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "king-kong-recompiled",
+      "name": "King Kong Recompiled",
+      "category": "ai-games",
+      "rebuilds": "Peter Jackson's King Kong (Xbox 360, 2005)",
+      "summary": "A native PC port by static recompilation. Its AI disclosure says it was made almost entirely with Claude Code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "TekRantGaming",
+      "repo": "https://github.com/TekRantGaming/king-kong-recompiled",
+      "url": "https://kong.tekrantgaming.com/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 328,
+        "pushed": "2026-12-01",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "earthworm-jim-hd-recompiled",
+      "name": "Earthworm Jim HD Recompiled",
+      "category": "ai-games",
+      "rebuilds": "Earthworm Jim HD (Xbox 360, 2010)",
+      "summary": "A native Windows and Linux port of the XBLA game by static recompilation, with a controller-friendly launcher. Its AI disclosure says it was made almost entirely with Claude Code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "TekRantGaming",
+      "repo": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 153,
+        "pushed": "2026-12-03",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "dr2-case-zero-recomp",
+      "name": "Dead Rising 2: Case Zero Recomp",
+      "category": "ai-games",
+      "rebuilds": "Dead Rising 2: Case Zero (Xbox 360, 2010)",
+      "summary": "A native Windows and Linux port of the XBLA prologue by static recompilation, with Vulkan and online play through the XenonLive launcher. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "wivi514",
+      "repo": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 127,
+        "pushed": "2026-10-20",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "dr2-case-west-recomp",
+      "name": "Dead Rising 2: Case West Recomp",
+      "category": "ai-games",
+      "rebuilds": "Dead Rising 2: Case West (Xbox 360, 2010)",
+      "summary": "The same treatment for the XBLA epilogue: native Windows and Linux, Vulkan, keyboard and controller. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "wivi514",
+      "repo": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 122,
+        "pushed": "2026-10-20",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "restreet",
+      "name": "ReStreet",
+      "category": "ai-games",
+      "rebuilds": "FIFA Street (Xbox 360/PS3, 2012)",
+      "summary": "FIFA Street recompiled for Windows, with online play and a launcher with friends, chat and rooms. Developed with ChatGPT, Codex and Claude Code, directed and tested by the author.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "samuelit0davila",
+      "repo": "https://github.com/samuelit0davila/fifa-street-pc-port",
+      "url": "https://samuelit0davila.github.io/fifa-street-pc-port/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 556,
+        "pushed": "2026-11-14",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "snap64-recomp",
+      "name": "Snap64 Recomp",
+      "category": "ai-games",
+      "rebuilds": "Pokémon Snap (N64, 1999)",
+      "summary": "A native port for Windows, Linux, the Steam Deck, macOS and Android made with N64: Recompiled; it plays like the cartridge and every enhancement is opt-in. Made with Claude Code.",
+      "ai": "built",
+      "method": "recompilation",
+      "by": "JackandBeans",
+      "repo": "https://github.com/JackandBeans/Snap64Recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 151,
+        "pushed": "2026-11-30",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "ygo-fm-recompiled",
+      "name": "Yu-Gi-Oh! Forbidden Memories Recompiled",
+      "category": "ai-games",
+      "rebuilds": "Yu-Gi-Oh! Forbidden Memories (PS1, 1999)",
+      "summary": "Rebuilt from its decompiled source as a native game for Windows and Linux, with a macOS source build. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "decompilation",
+      "by": "krystalgamer",
+      "repo": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 371,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "vandal-hearts-pc",
+      "name": "Vandal Hearts PC Port",
+      "category": "ai-games",
+      "rebuilds": "Vandal Hearts (PS1, 1996)",
+      "summary": "A native Windows and Linux port built on byte-exact matching decompilations; one executable runs the US, Asian and Japanese discs. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "decompilation",
+      "by": "HalmyLyseas",
+      "repo": "https://github.com/HalmyLyseas/VandalHearts-PcPort",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 72,
+        "pushed": "2026-08-31",
+        "archived": false,
+        "licence": "GPL-2.0"
+      }
+    },
+    {
+      "id": "umk3-ios-decomp",
+      "name": "Ultimate Mortal Kombat 3 iOS decompilation",
+      "category": "ai-games",
+      "rebuilds": "Ultimate Mortal Kombat 3 (iOS, 2011)",
+      "summary": "All 2,572 game functions transcribed to C and checked against the original binary, with a native PC port adding widescreen, HD textures and multiplayer. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "decompilation",
+      "by": "MaryNCRT",
+      "repo": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 92,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "xmen2-pc",
+      "name": "X-Men 2: Clone Wars PC",
+      "category": "ai-games",
+      "rebuilds": "X-Men 2: Clone Wars (Genesis, 1995)",
+      "summary": "A native PC game built from a complete decompilation, with widescreen, high frame rates and up to four players locally or online with rollback. The README says Claude Code wrote almost all of it in nine days.",
+      "ai": "built",
+      "method": "decompilation",
+      "by": "crabsmack",
+      "repo": "https://github.com/crabsmack/xmen2-pc",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 49,
+        "pushed": "2026-12-17",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "wc1-re",
+      "name": "Wing Commander source reconstruction",
+      "category": "ai-games",
+      "rebuilds": "Wing Commander (PC, 1990)",
+      "summary": "Recreates the source of Wing Commander as shipped in The Kilrathi Saga, rebuilding WC1.EXE byte for byte, plus an SDL2 port. Codex and Claude were used.",
+      "ai": "built",
+      "method": "decompilation",
+      "by": "neuromancer",
+      "repo": "https://github.com/neuromancer/wc1-re",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 93,
+        "pushed": "2026-12-19",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "wc2-re",
+      "name": "Wing Commander II source reconstruction",
+      "category": "ai-games",
+      "rebuilds": "Wing Commander II (PC, 1991)",
+      "summary": "The same for Wing Commander II: a byte-for-byte rebuild of WC2.EXE and an SDL2 port. Codex and Claude were used.",
+      "ai": "built",
+      "method": "decompilation",
+      "by": "neuromancer",
+      "repo": "https://github.com/neuromancer/wc2-re",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 52,
+        "pushed": "2026-12-08",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "ctw-native",
+      "name": "Chinatown Wars Native",
+      "category": "ai-games",
+      "rebuilds": "Grand Theft Auto: Chinatown Wars (Android 4.4.243)",
+      "summary": "GTA: Chinatown Wars as a native Windows and Linux game rebuilt in C++ with SDL2 and OpenGL, running from your own Android copy's files. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "official-kryo-to",
+      "repo": "https://github.com/official-kryo-to/ctw-native",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 106,
+        "pushed": "2026-12-11",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "mdk-sdl",
+      "name": "mdk-sdl",
+      "category": "ai-games",
+      "rebuilds": "MDK (PC, 1997)",
+      "summary": "A port of Shiny's MDK to C++20 and SDL3 based on reverse engineering, with stereo 3D, a Cardboard VR viewer and gamepads; work in progress. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "nautilusbits",
+      "repo": "https://github.com/nautilusbits/mdk-sdl",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 130,
+        "pushed": "2026-11-21",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "nvforever",
+      "name": "NVForever",
+      "category": "ai-games",
+      "rebuilds": "Fallout: New Vegas engine (PC, 2010)",
+      "summary": "A clean-room Rust reimplementation of the New Vegas engine in the spirit of OpenMW; it runs on your own game's data and contains no Bethesda or Gamebryo code. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "clean-room",
+      "by": "LootJunkieAzza",
+      "repo": "https://github.com/LootJunkieAzza/NVForever",
+      "url": "https://nv-forever.com",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 467,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "openbattlefield2",
+      "name": "OpenBattlefield2",
+      "category": "ai-games",
+      "rebuilds": "Refractor 2 engine, Battlefield 2 (PC, 2005)",
+      "summary": "A clean-room C++20 reimplementation of DICE's Refractor 2 engine; it ships no content and reads your installed copy. Many commits are co-written with Claude.",
+      "ai": "assisted",
+      "method": "clean-room",
+      "by": "Moxnatiy",
+      "repo": "https://github.com/Moxnatiy/OpenBattlefield2",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 78,
+        "pushed": "2026-11-30",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "ta-reborn",
+      "name": "TA Reborn",
+      "category": "ai-games",
+      "rebuilds": "Total Annihilation (PC, 1997)",
+      "summary": "A clean-room Rust reimplementation of the RTS engine that plays your own GOG or Steam copy with ray tracing, 20,000-unit battles, lockstep multiplayer and a mod launcher. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "clean-room",
+      "by": "Jared-woodruff",
+      "repo": "https://github.com/Jared-woodruff/TA-Reborn",
+      "url": "https://ta-reborn.com/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 53,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "opensgolf",
+      "name": "OpenSGolf",
+      "category": "ai-games",
+      "rebuilds": "Sid Meier's SimGolf (PC, 2002)",
+      "summary": "An open engine that plays SimGolf, now with multiplayer, on Windows, macOS, Linux, Android and the web; it uses the original files if you have them or its own free art. Nearly every commit is co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "crspytopgn",
+      "repo": "https://github.com/crspytopgn/opensgolf",
+      "url": "https://crspytopgn.github.io/opensgolf/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 70,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "GPL-2.0"
+      }
+    },
+    {
+      "id": "openmcm2",
+      "name": "OpenMCM2",
+      "category": "ai-games",
+      "rebuilds": "Motocross Madness 2 (PC, 2000)",
+      "summary": "An engine written from scratch in Rust from a study of the original, native on macOS, Windows and Linux; built with Claude Code and tested ride by ride against the game.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "crspytopgn",
+      "repo": "https://github.com/crspytopgn/openmcm2",
+      "url": "https://crspytopgn.github.io/openmcm2/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 56,
+        "pushed": "2026-12-17",
+        "archived": false,
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "id": "ultima5-engine",
+      "name": "Ultima V engine",
+      "category": "ai-games",
+      "rebuilds": "Ultima V: Warriors of Destiny (DOS, 1988)",
+      "summary": "A new TypeScript engine for the browser, desktop, Steam Deck and Android that, like OpenMW, ships none of the game and plays your own copy. Most commits are co-written with Claude.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "synthwave-pixel",
+      "repo": "https://github.com/synthwave-pixel/ultima5",
+      "url": "https://synthwave-pixel.github.io/ultima5/",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 66,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": null
+      }
+    },
+    {
+      "id": "rrt2-decomp",
+      "name": "Railroad Tycoon II reimplementation",
+      "category": "ai-games",
+      "rebuilds": "Railroad Tycoon II (PC, 1998)",
+      "summary": "Reverse engineering and a modern Rust reimplementation with the same isometric gameplay at 1080p, 4K and ultrawide; the work is split between specialised AI agents.",
+      "ai": "built",
+      "method": "reimplementation",
+      "by": "pedryvo",
+      "repo": "https://github.com/pedryvo/rrt2-decomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 34,
+        "pushed": "2026-11-19",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "wiicompiled",
+      "name": "WiiCompiled",
+      "category": "ai-games",
+      "rebuilds": "Mario Kart Wii (Wii, 2008)",
+      "summary": "The first static recompilation of a Wii game: a native PC port of Mario Kart Wii with no emulator, interpreter or JIT. Its README says AI coding tools were used in development, and other Wii ports now build on it.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "patchzyy",
+      "repo": "https://github.com/patchzyy/Wiicompiled",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1538,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "pipeknight-ps2-racing",
+      "name": "PipeKnight's PS2 racing recompilations",
+      "category": "ai-games",
+      "rebuilds": "TOCA Race Driver 2 and 3, WRC: Rally Evolved, Sega Rally 2006, R: Racing Evolution and four Tokyo Xtreme Racer games (PS2)",
+      "summary": "Nine game-specific launchers that use ps2-native-recomp to build a native Windows runner from your own disc, with Linux and macOS packages. Also by DRIG's author, who directs the work and uses coding agents to implement and test it.",
+      "ai": "assisted",
+      "method": "recompilation",
+      "by": "PipeKnight",
+      "repo": "https://github.com/PipeKnight/toca-race-driver-3",
+      "url": "https://github.com/PipeKnight?tab=repositories&q=recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 14,
+        "pushed": "2026-12-21",
+        "archived": false,
+        "licence": "MIT"
+      }
+    },
+    {
+      "id": "ps2-native-recomp",
+      "name": "ps2-native-recomp",
+      "category": "decomp",
+      "rebuilds": "PlayStation 2 games",
+      "summary": "Turns a PS2 disc image into a native PC program by static recompilation, building on ps2-web-recomp; dozens of games have been tested and God of War II played through. Bring your own disc.",
+      "ai": "unknown",
+      "method": "recompilation",
+      "by": "exoteric33",
+      "repo": "https://github.com/exoteric33/ps2-native-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 305,
+        "pushed": "2026-12-20",
+        "archived": false,
+        "licence": "GPL-3.0"
+      }
+    },
+    {
+      "id": "driveclub-recomp",
+      "name": "DriveClub Recomp",
+      "category": "decomp",
+      "rebuilds": "DriveClub (PS4, 2014)",
+      "summary": "DriveClub 1.28 running natively on Windows, Linux and macOS, with a launcher, benchmark mode and planned modding plugins.",
+      "ai": "unknown",
+      "method": "recompilation",
+      "by": "OverkillLabs3",
+      "repo": "https://github.com/OverkillLabs3/driveclub-recomp",
+      "year": 2026,
+      "added": "2026-12-21",
+      "github": {
+        "stars": 1224,
+        "pushed": "2026-12-19",
+        "archived": false,
+        "licence": "GPL-2.0"
+      }
     }
   ],
   "sources": [
@@ -1986,6 +3200,12 @@
       "by": "maluramichael",
       "url": "https://github.com/maluramichael/awesome-reverse-engineer-anything",
       "note": "Trending open reverse-engineering projects across apps, games, consoles, protocols and devices, with daily star trends."
+    },
+    {
+      "name": "Awesome Reverse Engineered (alexgaoth)",
+      "by": "alexgaoth",
+      "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
+      "note": "17,000+ open-source tools built by reverse engineering closed apps, APIs and devices."
     }
   ]
 }
