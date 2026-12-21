@@ -23,7 +23,7 @@ If this list is useful to you, **star the repo**. It helps other people find it.
 ## The list
 
 <!-- list:start -->
-_98 projects. List updated 16 Dec 2026; GitHub stars refreshed 16 Dec 2026. Browse, search and filter it at [ai-rebuilds.com](https://ai-rebuilds.com)._
+_99 projects. List updated 20 Dec 2026; GitHub stars refreshed 16 Dec 2026. Browse, search and filter it at [ai-rebuilds.com](https://ai-rebuilds.com)._
 
 - [ArtCraft Crafting Apps](#artcraft-crafting-apps)
 - [Software rebuilt with AI](#software-rebuilt-with-ai)
@@ -90,6 +90,7 @@ Decompilations, recompilations and reconstructions of games where AI agents did 
 - **[Breath of Fire III PC Port](https://github.com/kerokline/BreathOfFire3PCPort)**: rebuilds Breath of Fire III (PC, 2001). Replaces the buggy 2001 Chinese PC port's executable with a decompiled one that carries no Capcom code, and installs from the PC, PlayStation or PSP release. The author, a database developer, says the project relies heavily on AI for its code. _AI-built, Decompilation, ★ 44_
 - **[Klonoa: Empire of Dreams decompilation](https://github.com/macabeus/kl-eod-decomp)**: rebuilds Klonoa: Empire of Dreams (GBA, 2001). A matching decompilation in progress since March 2026, with Claude Code credited in its commits. _AI-assisted, Decompilation, ★ 17_
 - **[HardDaysEngine](https://github.com/krj29b/HardDaysEngine)**: rebuilds Moonstone: A Hard Days Knight (Amiga, 1991). A Python engine that decodes the game's scripts, graphics and sound from your own Amiga disk images at runtime, and runs a deterministic 50 Hz simulation with exact 68000 arithmetic. The author describes it as a clean-room reimplementation. _AI-built, Clean-room, ★ 3_
+- **[OpenAllies](https://playopenallies.com/openallies)**: rebuilds Axis & Allies (PC, 2004). This Rust reimplementation uses Bevy to run campaigns, LAN battles and a scenario editor. It loads maps, models and audio from your own copy of the game with Expanded 16.1 installed. _AI-assisted, Reimplementation_
 
 ### Game engine reimplementations
 
