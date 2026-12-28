@@ -492,7 +492,7 @@
     <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="Tools for rebuilders" />
-    <content type="html">&lt;p&gt;A desktop app where coding agents decompile games you own into C or C++; a function counts only when the original compiler rebuilds it byte for byte. Works with Claude Code, Codex, Cursor and others.&lt;/p&gt;&lt;p&gt;AI-assisted, Tool, n-delic&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://decomp.ndelic.com/&quot;&gt;Website&lt;/a&gt; · &lt;a href=&quot;https://github.com/n-delic/decompdecomp&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;A desktop app where coding agents decompile games you own into C or C++; a function counts only when the original compiler rebuilds it byte for byte. Works with Claude Code, Codex, Cursor and others.&lt;/p&gt;&lt;p&gt;AI-assisted, Tool, n-delic&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://decomp.ndelic.com/&quot;&gt;Website&lt;/a&gt; · &lt;a href=&quot;https://github.com/decompteam/decompdecomp&quot;&gt;Source&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://ai-rebuilds.com/#benilla-wotlk</id>
